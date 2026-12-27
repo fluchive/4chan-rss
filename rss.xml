@@ -4,412 +4,419 @@
     <link>https://boards.4channel.org/</link>
     <description>Threads from multiple boards with more than 30 replies</description>
     <managingEditor>Anon</managingEditor>
-    <lastBuildDate>2026-12-26T21:28:59Z</lastBuildDate>
+    <lastBuildDate>2026-12-27T04:44:10Z</lastBuildDate>
     <item>
-      <title>[ 51] Which show was more influential?</title>
-      <link>https://boards.4channel.org/co/thread/156723325/</link>
-      <description>Which show was more influential?&lt;p&gt;Original filename: HaU-Tc0WMAAOZjv.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798316254598623.jpg&#39;&gt;&lt;img alt=&#39;HaU-Tc0WMAAOZjv.jpg&#39; src=&#39;http://i.4cdn.org/co/1798316254598623s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 36] /lmg/ - Local Models General</title>
+      <link>https://boards.4channel.org/g/thread/110713317/</link>
+      <description>/lmg/ - a general dedicated to the discussion and development of local language models.&lt;br&gt;&lt;br&gt;Previous threads: &lt;a href=&#34;/g/thread/110709832#p110709832&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;110709832&lt;/a&gt; &amp;amp; &lt;a href=&#34;/g/thread/110705552#p110705552&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;110705552&lt;/a&gt;&lt;br&gt;&lt;br&gt;►News&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/25) Ling-3.3-flash released: &lt;a href=&#39;https://hf.co/inclusionAI/Ling-3.3-flash&#39;&gt;https://hf.co/inclusionAI/Ling-3.3-flash&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/24) Hy4.1 Flash weights released 220B-A12B-N64B: &lt;a href=&#39;https://hf.co/tencent/Hy4.1-flash&#39;&gt;https://hf.co/tencent/Hy4.1-flash&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/23) GLM-5.4 released, built on Loop Transformer architecture: &lt;a href=&#39;https://hf.co/zai-org/GLM-5.4&#39;&gt;https://hf.co/zai-org/GLM-5.4&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/18) INTELLECT-4 released, trained on DeepSeek-V4-Flash: &lt;a href=&#39;https://primeintellect.ai/blog/intellect-4&#39;&gt;https://primeintellect.ai/blog/intellect-4&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/18) Muse Glimmer 1.5 released: &lt;a href=&#39;https://hf.co/meta-models/Muse-Glimmer-1.5-30B&#39;&gt;https://hf.co/meta-models/Muse-Glimmer-1.5-30B&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/17) Mistral 5 aka NemoChonks released: &lt;a href=&#39;https://hf.co/collections/mistralai/mistral-5&#39;&gt;https://hf.co/collections/mistralai/mistral-5&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/15) Apple releases FLiTo for fast high-fidelity image-to-3D generation: &lt;a href=&#39;https://apple-aiml-research.github.io/ml-flito&#39;&gt;https://apple-aiml-research.github.io/ml-flito&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;►News Archive: &lt;a href=&#39;https://rentry.org/lmg-news-archive&#39;&gt;https://rentry.org/lmg-news-archive&lt;/a&gt;&lt;br&gt;►Links: &lt;a href=&#39;https://rentry.org/LocalModelsLinks&#39;&gt;https://rentry.org/LocalModelsLinks&lt;/a&gt;&lt;br&gt;►Official /lmg/ card: &lt;a href=&#39;https://files.catbox.moe/cbclyf.png&#39;&gt;https://files.catbox.moe/cbclyf.png&lt;/a&gt;&lt;br&gt;&lt;br&gt;►Getting Started&lt;br&gt;&lt;a href=&#39;https://rentry.org/lmg-for-dummies&#39;&gt;https://rentry.org/lmg-for-dummies&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/lmg-build-guides&#39;&gt;https://rentry.org/lmg-build-guides&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/IsolatedLinuxWebService&#39;&gt;https://rentry.org/IsolatedLinuxWebService&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/recommended-models&#39;&gt;https://rentry.org/recommended-models&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/samplers&#39;&gt;https://rentry.org/samplers&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/MikupadIntroGuide&#39;&gt;https://rentry.org/MikupadIntroGuide&lt;/a&gt;&lt;br&gt;&lt;br&gt;►Further Learning&lt;br&gt;&lt;a href=&#39;https://rentry.org/machine-learning-roadmap&#39;&gt;https://rentry.org/machine-learning-roadmap&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/llm-training&#39;&gt;https://rentry.org/llm-training&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/LocalModelsPapers&#39;&gt;https://rentry.org/LocalModelsPapers&lt;/a&gt;&lt;br&gt;&lt;br&gt;►Benchmarks&lt;br&gt;LiveBench: &lt;a href=&#39;https://livebench.ai&#39;&gt;https://livebench.ai&lt;/a&gt;&lt;br&gt;Artificial Analysis: &lt;a href=&#39;https://artificialanalysis.ai/leaderboards/models&#39;&gt;https://artificialanalysis.ai/leaderboards/models&lt;/a&gt;&lt;br&gt;Software Engineering: &lt;a href=&#39;https://cognition.com/frontiercode&#39;&gt;https://cognition.com/frontiercode&lt;/a&gt;&lt;br&gt;Context Length: &lt;a href=&#39;https://github.com/RecapAnon/NoLiMa&#39;&gt;https://github.com/RecapAnon/NoLiMa&lt;/a&gt;&lt;br&gt;&lt;br&gt;►Text Gen. UI, Inference Engines&lt;br&gt;&lt;a href=&#39;https://github.com/lmg-anon/mikupad&#39;&gt;https://github.com/lmg-anon/mikupad&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/oobabooga/text-generation-webui&#39;&gt;https://github.com/oobabooga/text-generation-webui&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/LostRuins/koboldcpp&#39;&gt;https://github.com/LostRuins/koboldcpp&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/ggerganov/llama.cpp&#39;&gt;https://github.com/ggerganov/llama.cpp&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/theroyallab/tabbyAPI&#39;&gt;https://github.com/theroyallab/tabbyAPI&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/vllm-project/vllm&#39;&gt;https://github.com/vllm-project/vllm&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/custom-uis&#39;&gt;https://rentry.org/custom-uis&lt;/a&gt;&lt;p&gt;Original filename: photo_2026-12-24_13-29-03 (3).jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798344382397551.jpg&#39;&gt;&lt;img alt=&#39;photo_2026-12-24_13-29-03 (3).jpg&#39; src=&#39;http://i.4cdn.org/g/1798344382397551s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T20:17:34Z</pubDate>
+      <pubDate>2026-12-27T04:06:22Z</pubDate>
     </item>
     <item>
-      <title>[ 45] Genuinely how can you defend Jason after the last Boobie interaction? Genuinely</title>
-      <link>https://boards.4channel.org/v/thread/754620853/</link>
-      <description>Genuinely how can you defend Jason after the last Boobie interaction? Genuinely unrealistic to not kill him when he was in the apartment.&lt;br&gt;I was a jason defender until that scene&lt;p&gt;Original filename: IMG_8509.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798315841813187.jpg&#39;&gt;&lt;img alt=&#39;IMG_8509.jpg&#39; src=&#39;http://i.4cdn.org/v/1798315841813187s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 33] How did this freakshit game become so popular?</title>
+      <link>https://boards.4channel.org/v/thread/754640405/</link>
+      <description>How did this freakshit game become so popular?&lt;p&gt;Original filename: IMG_8629.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798341996388451.jpg&#39;&gt;&lt;img alt=&#39;IMG_8629.jpg&#39; src=&#39;http://i.4cdn.org/v/1798341996388451s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T20:10:41Z</pubDate>
+      <pubDate>2026-12-27T03:26:36Z</pubDate>
     </item>
     <item>
-      <title>[180] /EPL/ - HAPPY NEW YEAR</title>
+      <title>[ 57] AI just beat Super Mario Bros. 1 in less than a minute after people have been s</title>
+      <link>https://boards.4channel.org/v/thread/754640192/</link>
+      <description>AI just beat Super Mario Bros. 1 in less than a minute after people have been searching for exploits for 30+ years.&lt;br&gt;&lt;br&gt;And yall don&amp;#039;t think it&amp;#039;s gonna cure cancer?&lt;p&gt;Original filename: Screenshot 2026-12-26 220712.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798341677647940.png&#39;&gt;&lt;img alt=&#39;Screenshot 2026-12-26 220712.png&#39; src=&#39;http://i.4cdn.org/v/1798341677647940s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T03:21:17Z</pubDate>
+    </item>
+    <item>
+      <title>[ 89] AI IS REPLACING SPEEDRUNNERS</title>
+      <link>https://boards.4channel.org/g/thread/110712947/</link>
+      <description>&lt;p&gt;Original filename: 1798107236175051.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798340504444857.png&#39;&gt;&lt;img alt=&#39;1798107236175051.png&#39; src=&#39;http://i.4cdn.org/g/1798340504444857s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T03:01:44Z</pubDate>
+    </item>
+    <item>
+      <title>[222] /cric/</title>
+      <link>https://boards.4channel.org/sp/thread/159139868/</link>
+      <description>Boxing Day Test&lt;br&gt;&lt;br&gt;AUS 220/8 v NZ&lt;br&gt;&lt;br&gt;Session 2, Day 2&lt;p&gt;Original filename: image.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798339788394314.jpg&#39;&gt;&lt;img alt=&#39;image.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798339788394314s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T02:49:48Z</pubDate>
+    </item>
+    <item>
+      <title>[ 66] why is that?</title>
+      <link>https://boards.4channel.org/v/thread/754638545/</link>
+      <description>why is that?&lt;p&gt;Original filename: 1789976325000773.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798339464940922.png&#39;&gt;&lt;img alt=&#39;1789976325000773.png&#39; src=&#39;http://i.4cdn.org/v/1798339464940922s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T02:44:24Z</pubDate>
+    </item>
+    <item>
+      <title>[262] /hoc/</title>
+      <link>https://boards.4channel.org/sp/thread/159139522/</link>
+      <description>Mammoth Edition &lt;br&gt;Last time &lt;a href=&#34;/sp/thread/159134932#p159134932&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;159134932&lt;/a&gt;&lt;p&gt;Original filename: 1761082916756827.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798338328545167.jpg&#39;&gt;&lt;img alt=&#39;1761082916756827.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798338328545167s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T02:25:28Z</pubDate>
+    </item>
+    <item>
+      <title>[ 38] You wont own a GPU but rent it.&#xD; &#xD; :)</title>
+      <link>https://boards.4channel.org/g/thread/110712594/</link>
+      <description>You wont own a GPU but rent it.&lt;br&gt;&lt;br&gt;:)&lt;p&gt;Original filename: Captura de pantalla_20261226_210048.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798337220414721.jpg&#39;&gt;&lt;img alt=&#39;Captura de pantalla_20261226_210048.jpg&#39; src=&#39;http://i.4cdn.org/g/1798337220414721s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T02:07:00Z</pubDate>
+    </item>
+    <item>
+      <title>[ 68] Every single piracy site is getting hacked.</title>
+      <link>https://boards.4channel.org/v/thread/754636431/</link>
+      <description>Surely this has nothing to do with with ((((Them)))) trying to destroy every single piracy site.&lt;p&gt;Original filename: file.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798336617992402.png&#39;&gt;&lt;img alt=&#39;file.png&#39; src=&#39;http://i.4cdn.org/v/1798336617992402s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T01:56:57Z</pubDate>
+    </item>
+    <item>
+      <title>[ 58] Based Chinese devs making video games for incels</title>
+      <link>https://boards.4channel.org/v/thread/754635962/</link>
+      <description>Based Chinese devs making video games for incels&lt;p&gt;Original filename: 340101E1-0608-440F-9A64-F4BF7C7F7F28.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798335989205737.jpg&#39;&gt;&lt;img alt=&#39;340101E1-0608-440F-9A64-F4BF7C7F7F28.jpg&#39; src=&#39;http://i.4cdn.org/v/1798335989205737s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T01:46:29Z</pubDate>
+    </item>
+    <item>
+      <title>[ 44] &gt;You’re a thick one, Ms. Grinch</title>
+      <link>https://boards.4channel.org/co/thread/156726214/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;You’re a thick one, Ms. Grinch&lt;/span&gt;&lt;p&gt;Original filename: IMG_1574.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798333850546736.jpg&#39;&gt;&lt;img alt=&#39;IMG_1574.jpg&#39; src=&#39;http://i.4cdn.org/co/1798333850546736s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T01:10:50Z</pubDate>
+    </item>
+    <item>
+      <title>[ 30] Happy Kwanzaa everyone</title>
+      <link>https://boards.4channel.org/co/thread/156726186/</link>
+      <description>Happy Kwanzaa everyone&lt;p&gt;Original filename: 1798333422195814.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798333611802774.png&#39;&gt;&lt;img alt=&#39;1798333422195814.png&#39; src=&#39;http://i.4cdn.org/co/1798333611802774s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T01:06:51Z</pubDate>
+    </item>
+    <item>
+      <title>[174] Toonami General #1</title>
+      <link>https://boards.4channel.org/co/thread/156725845/</link>
+      <description>Toonami Drinking Game&lt;br&gt;&lt;a href=&#39;https://rentry.org/ToonamiDrinkingGame&#39;&gt;https://rentry.org/ToonamiDrinkingGame&lt;/a&gt;&lt;br&gt;&lt;br&gt;Toonami Bumps&lt;br&gt;&lt;a href=&#39;https://www.youtube.com/watch?v=oCCY-WvwtFo&#39;&gt;https://www.youtube.com/watch?v=oCCY-WvwtFo&lt;/a&gt;&lt;br&gt;&lt;br&gt;New Shows&lt;br&gt;Ninja Kamui - &lt;a href=&#39;https://www.animenewsnetwork.com/news/2025-06-12/ninja-kamui-anime-gets-2-more-seasons/.225517&#39;&gt;https://www.animenewsnetwork.com/news/2025-06-12/ninja-kamui-anime-gets-2-more-seasons/.225517&lt;/a&gt;&lt;br&gt;&lt;br&gt;Toonami Hours Update&lt;br&gt;&lt;a href=&#39;https://x.com/ToonamiNews/status/2136612963926872117&#39;&gt;https://x.com/ToonamiNews/status/2136612963926872117&lt;/a&gt;&lt;p&gt;Original filename: 1797744508004119.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798332029690874.jpg&#39;&gt;&lt;img alt=&#39;1797744508004119.jpg&#39; src=&#39;http://i.4cdn.org/co/1798332029690874s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Temporary Toonami General Guy</author>
+      <pubDate>2026-12-27T00:40:29Z</pubDate>
+    </item>
+    <item>
+      <title>[ 50] It really is like this, hardly an exaggeration.</title>
+      <link>https://boards.4channel.org/v/thread/754633194/</link>
+      <description>It really is like this, hardly an exaggeration.&lt;p&gt;Original filename: 1797409443550960m.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798332003144634.jpg&#39;&gt;&lt;img alt=&#39;1797409443550960m.jpg&#39; src=&#39;http://i.4cdn.org/v/1798332003144634s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T00:40:03Z</pubDate>
+    </item>
+    <item>
+      <title>[ 60] &gt;Star Wars game&#xD; &gt; Doesn&#39;t have cute alien waifus&#xD; Why bother?</title>
+      <link>https://boards.4channel.org/v/thread/754632420/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;Star Wars game&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt; Doesn&amp;#039;t have cute alien waifus&lt;/span&gt;&lt;br&gt;Why bother?&lt;p&gt;Original filename: Snips.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798331007265727.jpg&#39;&gt;&lt;img alt=&#39;Snips.jpg&#39; src=&#39;http://i.4cdn.org/v/1798331007265727s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T00:23:27Z</pubDate>
+    </item>
+    <item>
+      <title>[154] /vcg/ — Vibe-Coding General</title>
+      <link>https://boards.4channel.org/g/thread/110711863/</link>
+      <description>A general for vibe coding, agentic engineering, coding agents, and shipping code with LLMs.&lt;br&gt;&lt;br&gt;You use Git — right, anon?&lt;br&gt;&lt;br&gt;## Motto&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&amp;gt;nobody will ever use it&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;I don’t care, I will use it and that’s all that matters&lt;/span&gt;&lt;br&gt;&lt;br&gt;## What “vibe coding” is, and how to do it&lt;br&gt;&lt;a href=&#39;https://simonwillison.net/2025/Mar/19/vibe-coding/&#39;&gt;https://simonwillison.net/2025/Mar/19/vibe-coding/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://simonwillison.net/2025/Mar/11/using-llms-for-code/&#39;&gt;https://simonwillison.net/2025/Mar/11/using-llms-for-code/&lt;/a&gt;&lt;br&gt;&lt;br&gt;## Related generals&lt;br&gt;&lt;a href=&#34;//boards.4chan.org/g/catalog#s=lmg%2F&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;&amp;gt;/g/lmg/&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;//boards.4chan.org/g/catalog#s=aigdg%2F&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;&amp;gt;/g/aigdg/&lt;/a&gt;&lt;br&gt;&lt;a href=&#34;//boards.4chan.org/vr/catalog#s=compy%2F&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;&amp;gt;/vr/compy/&lt;/a&gt;&lt;br&gt;&lt;br&gt;----&lt;br&gt;&lt;br&gt;## Frontier models using fully-general tooling — start here if you have $20 or so&lt;br&gt;&lt;a href=&#39;https://claude.com/product/claude-code&#39;&gt;https://claude.com/product/claude-code&lt;/a&gt; — Anthropic’s Claude Code&lt;br&gt;&lt;a href=&#39;https://developers.openai.com/codex/cli&#39;&gt;https://developers.openai.com/codex/cli&lt;/a&gt; — OpenAI’s Codex&lt;br&gt;&lt;a href=&#39;https://antigravity.google/pricing&#39;&gt;https://antigravity.google/pricing&lt;/a&gt; — Google’s Antigravity&lt;br&gt;&lt;br&gt;## Near-the-old-frontier models for code&lt;br&gt;&lt;a href=&#39;https://x.ai/cli&#39;&gt;https://x.ai/cli&lt;/a&gt; — no 5h limit for only $30/month; has Grok Bots&lt;br&gt;&lt;br&gt;----&lt;br&gt;&lt;br&gt;## Prompting&lt;br&gt;&lt;a href=&#39;https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview&#39;&gt;https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://developers.openai.com/api/docs/guides/latest-model&#39;&gt;https://developers.openai.com/api/docs/guides/latest-model&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://copyconstruct.medium.com/how-to-effectively-debug-when-you-no-longer-understand-the-code-bd3dcb2c5f7b&#39;&gt;https://copyconstruct.medium.com/how-to-effectively-debug-when-you-no-longer-understand-the-code-bd3dcb2c5f7b&lt;/a&gt;&lt;br&gt;&lt;br&gt;## Skills&lt;br&gt;&lt;a href=&#39;https://github.com/mattpocock/skills&#39;&gt;https://github.com/mattpocock/skills&lt;/a&gt; — /grill-with-docs is a favorite&lt;br&gt;&lt;a href=&#39;https://github.com/Vuk97/forward-implementation-first&#39;&gt;https://github.com/Vuk97/forward-implementation-first&lt;/a&gt; — do less redundant bookkeeping&lt;br&gt;&lt;br&gt;## Other editors / terminal agents / coding agents&lt;br&gt;&lt;a href=&#39;https://osaurus.ai/&#39;&gt;https://osaurus.ai/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pi.dev/&#39;&gt;https://pi.dev/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://opencode.ai/&#39;&gt;https://opencode.ai/&lt;/a&gt;&lt;br&gt;&lt;br&gt;## Is our AIs unlearning?&lt;br&gt;&lt;a href=&#39;https://aistupidlevel.info/&#39;&gt;https://aistupidlevel.info/&lt;/a&gt;&lt;br&gt;&lt;br&gt;## Will there be a codex reset?&lt;br&gt;&lt;a href=&#39;https://codex-resets.com/&#39;&gt;https://codex-resets.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;## What we’ve done&lt;br&gt;&lt;a href=&#39;https://vcg.gitgud.site&#39;&gt;https://vcg.gitgud.site&lt;/a&gt;&lt;br&gt;&lt;br&gt;## Previous thread&lt;br&gt;&lt;a href=&#34;/g/thread/110707027#p110707027&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;110707027&lt;/a&gt;&lt;p&gt;Original filename: HaejWFtWUAAk9Bs.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798330620175397.jpg&#39;&gt;&lt;img alt=&#39;HaejWFtWUAAk9Bs.jpg&#39; src=&#39;http://i.4cdn.org/g/1798330620175397s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-27T00:17:00Z</pubDate>
+    </item>
+    <item>
+      <title>[ 32] MH: World</title>
+      <link>https://boards.4channel.org/v/thread/754629763/</link>
+      <description>When does this game get fun? I&amp;#039;m new to Monster Hunter.&lt;p&gt;Original filename: capsule_616x353.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798327591382690.jpg&#39;&gt;&lt;img alt=&#39;capsule_616x353.jpg&#39; src=&#39;http://i.4cdn.org/v/1798327591382690s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T23:26:31Z</pubDate>
+    </item>
+    <item>
+      <title>[181] /co/ Book Club Storytime - 500 Great Comicbook Action Heroes (2004) Part 2</title>
+      <link>https://boards.4channel.org/co/thread/156725042/</link>
+      <description>Previous thread&lt;br&gt;&lt;a href=&#34;/co/thread/156723769#p156723769&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;156723769&lt;/a&gt;&lt;p&gt;Original filename: 0196.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798327504822922.jpg&#39;&gt;&lt;img alt=&#39;0196.jpg&#39; src=&#39;http://i.4cdn.org/co/1798327504822922s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T23:25:04Z</pubDate>
+    </item>
+    <item>
+      <title>[116] &gt;you fail skill check</title>
+      <link>https://boards.4channel.org/v/thread/754628767/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;you fail skill check&lt;/span&gt;&lt;p&gt;Original filename: nuttyputty.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798326243105568.jpg&#39;&gt;&lt;img alt=&#39;nuttyputty.jpg&#39; src=&#39;http://i.4cdn.org/v/1798326243105568s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T23:04:03Z</pubDate>
+    </item>
+    <item>
+      <title>[437] Steam Gifts thread&#xD; Are you playing the games you got gifted anon?</title>
+      <link>https://boards.4channel.org/v/thread/754625662/</link>
+      <description>Steam Gifts thread&lt;br&gt;Are you playing the games you got gifted anon?&lt;p&gt;Original filename: images.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798322180319957.jpg&#39;&gt;&lt;img alt=&#39;images.jpg&#39; src=&#39;http://i.4cdn.org/v/1798322180319957s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T21:56:20Z</pubDate>
+    </item>
+    <item>
+      <title>[ 81] How do you treat your ai agents? Are you nice to them?</title>
+      <link>https://boards.4channel.org/g/thread/110710603/</link>
+      <description>How do you treat your ai agents? Are you nice to them?&lt;p&gt;Original filename: image.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798319364557185.png&#39;&gt;&lt;img alt=&#39;image.png&#39; src=&#39;http://i.4cdn.org/g/1798319364557185s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T21:09:24Z</pubDate>
+    </item>
+    <item>
+      <title>[140] How exactly is Kreia wrong about the Force?</title>
+      <link>https://boards.4channel.org/v/thread/754623260/</link>
+      <description>How exactly is Kreia wrong about the Force?&lt;p&gt;Original filename: Kreia.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798319131014523.png&#39;&gt;&lt;img alt=&#39;Kreia.png&#39; src=&#39;http://i.4cdn.org/v/1798319131014523s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T21:05:31Z</pubDate>
+    </item>
+    <item>
+      <title>[ 65] What killed the hype?</title>
+      <link>https://boards.4channel.org/v/thread/754620076/</link>
+      <description>What killed the hype?&lt;p&gt;Original filename: Ba_america_fe18.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798314921586508.png&#39;&gt;&lt;img alt=&#39;Ba_america_fe18.png&#39; src=&#39;http://i.4cdn.org/v/1798314921586508s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T19:55:21Z</pubDate>
+    </item>
+    <item>
+      <title>[290] /EPL/ - HAPPY NEW YEAR</title>
       <link>https://boards.4channel.org/sp/thread/159134066/</link>
       <description>Ho ho ho, merry /mug/mas&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;THIS WEEKEND&amp;#039;S EPL: The last matchday of 2026 (plus boxing day specials)&lt;/span&gt;&lt;br&gt;Saturday, Dec 26:&lt;br&gt;12:30: Aston Villa 2-0 Leeds United&lt;br&gt;15:00:&lt;br&gt;Tottenham Hotspur 1-0 Bournemouth&lt;br&gt;Ipswich Town 0-0 Brentford&lt;br&gt;Fulham 0-4 Brighton &amp;amp; Hove Albion&lt;br&gt;Everton 0-2 Sunderland&lt;br&gt;17:30: Hull City 1-1 Liverpool&lt;br&gt;20:00: Newcastle United VS Manchester City (wait i thought it&amp;#039;s so over)&lt;br&gt;&lt;br&gt;Sunday, Dec 27:&lt;br&gt;14:00: Coventry City VS Chelsea&lt;br&gt;16:30: Manchester Dilated VS Nottingham Forest (THE /MUG/ YEAR IS HERE)&lt;br&gt;19:00: Crystal Palace VS Arsenal&lt;br&gt;Shoutout Vietnam&lt;p&gt;Original filename: 1789752349461053.mp4&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798313371166389.mp4&#39;&gt;&lt;img alt=&#39;1789752349461053.mp4&#39; src=&#39;http://i.4cdn.org/sp/1798313371166389s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-26T19:29:31Z</pubDate>
     </item>
     <item>
-      <title>[315] Newcastle - city game thread #1</title>
-      <link>https://boards.4channel.org/sp/thread/159134010/</link>
-      <description>Post slags while we wait&lt;p&gt;Original filename: IMG_7293.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798313139592887.jpg&#39;&gt;&lt;img alt=&#39;IMG_7293.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798313139592887s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T19:25:39Z</pubDate>
-    </item>
-    <item>
-      <title>[197] /lmg/ - Local Models General</title>
-      <link>https://boards.4channel.org/g/thread/110709832/</link>
-      <description>/lmg/ - a general dedicated to the discussion and development of local language models.&lt;br&gt;&lt;br&gt;Previous threads: &lt;a href=&#34;/g/thread/110705552#p110705552&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;110705552&lt;/a&gt; &amp;amp; &lt;a href=&#34;/g/thread/110701503#p110701503&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;110701503&lt;/a&gt;&lt;br&gt;&lt;br&gt;►News&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/25) Ling-3.3-flash released: &lt;a href=&#39;https://hf.co/inclusionAI/Ling-3.3-flash&#39;&gt;https://hf.co/inclusionAI/Ling-3.3-flash&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/24) Hy4.1 Flash weights released 220B-A12B-N64B: &lt;a href=&#39;https://hf.co/tencent/Hy4.1-flash&#39;&gt;https://hf.co/tencent/Hy4.1-flash&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/23) GLM-5.4 released, built on Loop Transformer architecture: &lt;a href=&#39;https://hf.co/zai-org/GLM-5.4&#39;&gt;https://hf.co/zai-org/GLM-5.4&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/18) INTELLECT-4 released, trained on DeepSeek-V4-Flash: &lt;a href=&#39;https://primeintellect.ai/blog/intellect-4&#39;&gt;https://primeintellect.ai/blog/intellect-4&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/18) Muse Glimmer 1.5 released: &lt;a href=&#39;https://hf.co/meta-models/Muse-Glimmer-1.5-30B&#39;&gt;https://hf.co/meta-models/Muse-Glimmer-1.5-30B&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/17) Mistral 5 aka NemoChonks released: &lt;a href=&#39;https://hf.co/collections/mistralai/mistral-5&#39;&gt;https://hf.co/collections/mistralai/mistral-5&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(12/15) Apple releases FLiTo for fast high-fidelity image-to-3D generation: &lt;a href=&#39;https://apple-aiml-research.github.io/ml-flito&#39;&gt;https://apple-aiml-research.github.io/ml-flito&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;►News Archive: &lt;a href=&#39;https://rentry.org/lmg-news-archive&#39;&gt;https://rentry.org/lmg-news-archive&lt;/a&gt;&lt;br&gt;►Links: &lt;a href=&#39;https://rentry.org/LocalModelsLinks&#39;&gt;https://rentry.org/LocalModelsLinks&lt;/a&gt;&lt;br&gt;►Official /lmg/ card: &lt;a href=&#39;https://files.catbox.moe/cbclyf.png&#39;&gt;https://files.catbox.moe/cbclyf.png&lt;/a&gt;&lt;br&gt;&lt;br&gt;►Getting Started&lt;br&gt;&lt;a href=&#39;https://rentry.org/lmg-for-dummies&#39;&gt;https://rentry.org/lmg-for-dummies&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/lmg-build-guides&#39;&gt;https://rentry.org/lmg-build-guides&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/IsolatedLinuxWebService&#39;&gt;https://rentry.org/IsolatedLinuxWebService&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/recommended-models&#39;&gt;https://rentry.org/recommended-models&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/samplers&#39;&gt;https://rentry.org/samplers&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/MikupadIntroGuide&#39;&gt;https://rentry.org/MikupadIntroGuide&lt;/a&gt;&lt;br&gt;&lt;br&gt;►Further Learning&lt;br&gt;&lt;a href=&#39;https://rentry.org/machine-learning-roadmap&#39;&gt;https://rentry.org/machine-learning-roadmap&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/llm-training&#39;&gt;https://rentry.org/llm-training&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/LocalModelsPapers&#39;&gt;https://rentry.org/LocalModelsPapers&lt;/a&gt;&lt;br&gt;&lt;br&gt;►Benchmarks&lt;br&gt;LiveBench: &lt;a href=&#39;https://livebench.ai&#39;&gt;https://livebench.ai&lt;/a&gt;&lt;br&gt;Artificial Analysis: &lt;a href=&#39;https://artificialanalysis.ai/leaderboards/models&#39;&gt;https://artificialanalysis.ai/leaderboards/models&lt;/a&gt;&lt;br&gt;Software Engineering: &lt;a href=&#39;https://cognition.com/frontiercode&#39;&gt;https://cognition.com/frontiercode&lt;/a&gt;&lt;br&gt;Context Length: &lt;a href=&#39;https://github.com/RecapAnon/NoLiMa&#39;&gt;https://github.com/RecapAnon/NoLiMa&lt;/a&gt;&lt;br&gt;&lt;br&gt;►Text Gen. UI, Inference Engines&lt;br&gt;&lt;a href=&#39;https://github.com/lmg-anon/mikupad&#39;&gt;https://github.com/lmg-anon/mikupad&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/oobabooga/text-generation-webui&#39;&gt;https://github.com/oobabooga/text-generation-webui&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/LostRuins/koboldcpp&#39;&gt;https://github.com/LostRuins/koboldcpp&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/ggerganov/llama.cpp&#39;&gt;https://github.com/ggerganov/llama.cpp&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/theroyallab/tabbyAPI&#39;&gt;https://github.com/theroyallab/tabbyAPI&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/vllm-project/vllm&#39;&gt;https://github.com/vllm-project/vllm&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.org/custom-uis&#39;&gt;https://rentry.org/custom-uis&lt;/a&gt;&lt;p&gt;Original filename: nemochonker gemma.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798312636485128.jpg&#39;&gt;&lt;img alt=&#39;nemochonker gemma.jpg&#39; src=&#39;http://i.4cdn.org/g/1798312636485128s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T19:17:16Z</pubDate>
-    </item>
-    <item>
-      <title>[195] /cfb/ general - Spaghetti Bowl Edition</title>
+      <title>[460] /cfb/ general - Spaghetti Bowl Edition</title>
       <link>https://boards.4channel.org/sp/thread/159133882/</link>
       <description>previous &lt;a href=&#34;/sp/thread/159110358#p159110358&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;159110358&lt;/a&gt;&lt;p&gt;Original filename: SAN DIEGO STATE SPAGHETTI (REPLAY).webm&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798312496589719.webm&#39;&gt;&lt;img alt=&#39;SAN DIEGO STATE SPAGHETTI (REPLAY).webm&#39; src=&#39;http://i.4cdn.org/sp/1798312496589719s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-26T19:14:56Z</pubDate>
     </item>
     <item>
-      <title>[106] how do I stop being such a fucking pussy when it comes to horror games?</title>
-      <link>https://boards.4channel.org/v/thread/754617834/</link>
-      <description>how do I stop being such a fucking pussy when it comes to horror games?&lt;p&gt;Original filename: 1761920158388.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798312395563533.jpg&#39;&gt;&lt;img alt=&#39;1761920158388.jpg&#39; src=&#39;http://i.4cdn.org/v/1798312395563533s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[371] /nfl/ general: Boxing Day Edition</title>
+      <link>https://boards.4channel.org/sp/thread/159133435/</link>
+      <description>Jesters of da Norf edition. &lt;br&gt;&lt;br&gt;News: Pray for Gonzo getting GRIDS after tackling the Mutt in a fair football play &lt;br&gt;&lt;br&gt;Previous&lt;br&gt;&lt;a href=&#34;/sp/thread/159130614#p159130614&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;159130614&lt;/a&gt;&lt;p&gt;Original filename: IMG_9601.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798309855815787.jpg&#39;&gt;&lt;img alt=&#39;IMG_9601.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798309855815787s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T19:13:15Z</pubDate>
+      <pubDate>2026-12-26T18:30:55Z</pubDate>
     </item>
     <item>
-      <title>[154] &gt;Spend $1200 with tax on a gaming PC&#xD; &gt;Can&#39;t play Apex Legends&#xD; &gt;Can&#39;t play tar</title>
-      <link>https://boards.4channel.org/v/thread/754617750/</link>
-      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;Spend $1200 with tax on a gaming PC&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Can&amp;#039;t play Apex Legends&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Can&amp;#039;t play tarkov&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Can&amp;#039;t play wardogs &lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Can&amp;#039;t play valorant&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Can&amp;#039;t play PUBG&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Can&amp;#039;t play Rust&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Can&amp;#039;t play destiny 2&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Oh what&amp;#039;s that you want to have cutscenes and proper music/loading screens that aren&amp;#039;t broken? That doesn&amp;#039;t work out of the box with regular proton, time to download an obscure version and go through settings&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Oh you want to just use your console without tinkering, yea no, XNA, old games all need tinkering to work&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Did we mention it&amp;#039;s also underpowered and can&amp;#039;t do 4K or even upscaling like a $600 used Xbox series X can?&lt;/span&gt;&lt;p&gt;Original filename: steammachinelinux.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798312283828080.jpg&#39;&gt;&lt;img alt=&#39;steammachinelinux.jpg&#39; src=&#39;http://i.4cdn.org/v/1798312283828080s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[309] /hsg/ - Homestuck General + Fan works</title>
+      <link>https://boards.4channel.org/co/thread/156722315/</link>
+      <description>Winter Edition&lt;br&gt;&lt;br&gt;QOTT: What is you favorite winter activity?&lt;br&gt;Last session: &lt;a href=&#34;/co/thread/156706513#p156706513&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;156706513&lt;/a&gt;&lt;br&gt;&lt;br&gt;New Home of /hsg/ favorite Prisounebound: &lt;a href=&#39;https://cspaintadventures.com&#39;&gt;https://cspaintadventures.com&lt;/a&gt;&lt;br&gt;&lt;br&gt;Homestuck Resources:&lt;br&gt;&lt;a href=&#39;https://homestuck.net/resources/booru/&#39;&gt;https://homestuck.net/resources/booru/&lt;/a&gt;&lt;br&gt;&lt;br&gt;The best way to read homestuck:&lt;br&gt;&lt;a href=&#39;https://uhca.carrd.co&#39;&gt;https://uhca.carrd.co&lt;/a&gt;&lt;br&gt;&lt;br&gt;Android ver:&lt;br&gt;&lt;a href=&#39;https://github.com/ltnkrieg/homestuck-collection-android&#39;&gt;https://github.com/ltnkrieg/homestuck-collection-android&lt;/a&gt;&lt;br&gt;&lt;br&gt;WHITEBOARD!&lt;br&gt;&lt;a href=&#39;https://r8.whiteboardfox.com/87753400-6519-6832&#39;&gt;https://r8.whiteboardfox.com/87753400-6519-6832&lt;/a&gt;&lt;br&gt;&lt;br&gt;MAGMA!&lt;br&gt;&lt;a href=&#39;https://magma.com/d/TmRsaE9L8P#vRQAgkUUHlBA9tVODAAAAAAA&#39;&gt;https://magma.com/d/TmRsaE9L8P#vRQAgkUUHlBA9tVODAAAAAAA&lt;/a&gt;&lt;p&gt;Original filename: do you wanna build a snowmaaaaaaaaaan.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798309297614049.jpg&#39;&gt;&lt;img alt=&#39;do you wanna build a snowmaaaaaaaaaan.jpg&#39; src=&#39;http://i.4cdn.org/co/1798309297614049s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T19:11:23Z</pubDate>
+      <pubDate>2026-12-26T18:21:37Z</pubDate>
     </item>
     <item>
-      <title>[388] GTA 6 PC Port/Recomp</title>
-      <link>https://boards.4channel.org/v/thread/754617663/</link>
-      <description>LMB 0.9.1 (below) is released, but it perform worse than previous LMB&lt;br&gt;Darner v2026.12.25.01 (above) is the new king of performance &lt;br&gt;No one use PengVIn because no one is using Linux&lt;p&gt;Original filename: 1791406977927051.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798312172848589.jpg&#39;&gt;&lt;img alt=&#39;1791406977927051.jpg&#39; src=&#39;http://i.4cdn.org/v/1798312172848589s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[444] Tabletop Simulator devs confirmed using AI for their 2.0 Overhaul.&#xD; &#xD; https://s</title>
+      <link>https://boards.4channel.org/v/thread/754614537/</link>
+      <description>Tabletop Simulator devs confirmed using AI for their 2.0 Overhaul.&lt;br&gt;&lt;br&gt;&lt;a href=&#39;https://store.steampowered.com/news/app/286160/view/202262643144132843&#39;&gt;https://store.steampowered.com/news/app/286160/view/202262643144132843&lt;/a&gt;&lt;p&gt;Original filename: 1774940156365784.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798308197690067.png&#39;&gt;&lt;img alt=&#39;1774940156365784.png&#39; src=&#39;http://i.4cdn.org/v/1798308197690067s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T19:09:32Z</pubDate>
+      <pubDate>2026-12-26T18:03:17Z</pubDate>
     </item>
     <item>
-      <title>[121] Serenity Storytime part 2</title>
-      <link>https://boards.4channel.org/co/thread/156722571/</link>
-      <description>Continuing with Volume 3!&lt;br&gt;&lt;br&gt;Prev&lt;br&gt;&lt;a href=&#34;/co/thread/156715280#p156715280&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;156715280&lt;/a&gt;&lt;p&gt;Original filename: cover.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798311298034032.jpg&#39;&gt;&lt;img alt=&#39;cover.jpg&#39; src=&#39;http://i.4cdn.org/co/1798311298034032s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[319] Fuck Lumerius</title>
+      <link>https://boards.4channel.org/v/thread/754609767/</link>
+      <description>nearly every attack is a OHK&lt;p&gt;Original filename: capsule_616x353.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798301375375004.jpg&#39;&gt;&lt;img alt=&#39;capsule_616x353.jpg&#39; src=&#39;http://i.4cdn.org/v/1798301375375004s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T18:54:58Z</pubDate>
+      <pubDate>2026-12-26T16:09:35Z</pubDate>
     </item>
     <item>
-      <title>[ 99] /smg/ - stock market general</title>
-      <link>https://boards.4channel.org/biz/thread/63102434/</link>
-      <description>storms coming edition&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Educational sites:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.investopedia.com&#39;&gt;https://www.investopedia.com&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Financial TV Streams:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.newslive.com/american/cnbc.html&#39;&gt;https://www.newslive.com/american/cnbc.html&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.youtube.com/watch?v=QB5BNdBFujE&#39;&gt;https://www.youtube.com/watch?v=QB5BNdBFujE&lt;/a&gt; [Embed]&lt;br&gt;&lt;a href=&#39;https://vimeo.com/783467521&#39;&gt;https://vimeo.com/783467521&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Charts:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.tradingview.com&#39;&gt;https://www.tradingview.com&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.finscreener.com&#39;&gt;https://www.finscreener.com&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.portfoliovisualizer.com&#39;&gt;https://www.portfoliovisualizer.com&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Screeners:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://finviz.com/&#39;&gt;https://finviz.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://etfdb.com/&#39;&gt;https://etfdb.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Gambling:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.optionsplaybook.com/options-introduction/&#39;&gt;https://www.optionsplaybook.com/options-introduction/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.optionsprofitcalculator.com&#39;&gt;https://www.optionsprofitcalculator.com&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://optionstrat.com/&#39;&gt;https://optionstrat.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.optionistics.com/quotes/option-prices&#39;&gt;https://www.optionistics.com/quotes/option-prices&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Pre-Market and Live data:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.investing.com/indices/indices-futures&#39;&gt;https://www.investing.com/indices/indices-futures&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://finance.yahoo.com/&#39;&gt;https://finance.yahoo.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Calendars&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.marketwatch.com/economy-politics/calendar&#39;&gt;https://www.marketwatch.com/economy-politics/calendar&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.earningswhispers.com/calendar&#39;&gt;https://www.earningswhispers.com/calendar&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.cmegroup.com/trading/interest-rates/countdown-to-fomc.html&#39;&gt;https://www.cmegroup.com/trading/interest-rates/countdown-to-fomc.html&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.mortgagenewsdaily.com/data/building-permits&#39;&gt;https://www.mortgagenewsdaily.com/data/building-permits&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Boomer Investing 101:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.bogleheads.org/wiki/Getting_started&#39;&gt;https://www.bogleheads.org/wiki/Getting_started&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.sec.gov/search-filings&#39;&gt;https://www.sec.gov/search-filings&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Misc:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.financialjuice.com/home&#39;&gt;https://www.financialjuice.com/home&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://finance.yahoo.com/trending-tickers&#39;&gt;https://finance.yahoo.com/trending-tickers&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://market24hclock.com/&#39;&gt;https://market24hclock.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.ptt.cc/bbs/Stock/index.html&#39;&gt;https://www.ptt.cc/bbs/Stock/index.html&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://disp.cc/m/Stock&#39;&gt;https://disp.cc/m/Stock&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.dividendchannel.com/drip-returns-calculator&#39;&gt;https://www.dividendchannel.com/drip-returns-calculator&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://brokerchooser.com/&#39;&gt;https://brokerchooser.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://thefinancials.com/markets/interest-rates/&#39;&gt;https://thefinancials.com/markets/interest-rates/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://iran.liveuamap.com/&#39;&gt;https://iran.liveuamap.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;Previous&lt;br&gt;&lt;a href=&#34;/biz/thread/63101072#p63101072&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;63101072&lt;/a&gt;&lt;p&gt;Original filename: 1770332830141279.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/biz/1798311265248654.jpg&#39;&gt;&lt;img alt=&#39;1770332830141279.jpg&#39; src=&#39;http://i.4cdn.org/biz/1798311265248654s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 44] &gt;Tulio does a jerking off gesture at the end</title>
+      <link>https://boards.4channel.org/co/thread/156721080/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;Tulio does a jerking off gesture at the end&lt;/span&gt;&lt;p&gt;Original filename: YouCut_20261212_193708914.webm&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798300100970709.webm&#39;&gt;&lt;img alt=&#39;YouCut_20261212_193708914.webm&#39; src=&#39;http://i.4cdn.org/co/1798300100970709s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T18:54:25Z</pubDate>
+      <pubDate>2026-12-26T15:48:20Z</pubDate>
     </item>
     <item>
-      <title>[ 61] How are Talesfags sensible enough to boycott their remake whereas FF7fags ate t</title>
-      <link>https://boards.4channel.org/v/thread/754616534/</link>
-      <description>How are Talesfags sensible enough to boycott their remake whereas FF7fags ate theres up?&lt;p&gt;Original filename: Tales of the Abyss Reprise is Getting ABSOLUTELY DESTROYED.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798310750535094.png&#39;&gt;&lt;img alt=&#39;Tales of the Abyss Reprise is Getting ABSOLUTELY DESTROYED.png&#39; src=&#39;http://i.4cdn.org/v/1798310750535094s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T18:45:50Z</pubDate>
-    </item>
-    <item>
-      <title>[ 95] Vidya technology thread</title>
-      <link>https://boards.4channel.org/v/thread/754616126/</link>
-      <description>Vidya technology thread&lt;p&gt;Original filename: 1796753564022316.mp4&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798310216632365.mp4&#39;&gt;&lt;img alt=&#39;1796753564022316.mp4&#39; src=&#39;http://i.4cdn.org/v/1798310216632365s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T18:36:56Z</pubDate>
-    </item>
-    <item>
-      <title>[305] https://tasvideos.org/AIPolicy&#xD; https://www.youtube.com/watch?v=p7nSALQKN68</title>
-      <link>https://boards.4channel.org/v/thread/754612934/</link>
-      <description>&lt;a href=&#39;https://tasvideos.org/AIPolicy&#39;&gt;https://tasvideos.org/AIPolicy&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.youtube.com/watch?v=p7nSALQKN68&#39;&gt;https://www.youtube.com/watch?v=p7nSALQKN68&lt;/a&gt;&lt;br&gt;&lt;br&gt;This is some bullshit.&lt;br&gt;Supposedly if I would have a powerful machines out of this space who would just branch every possible inputs from two gamepads to prove this new speedrun, then it would be VALID, becaue non-AI? AI bad? Bruteforce search good?&lt;br&gt;Also I can&amp;#039;t understand 100thcoin going upset over it as he was &amp;quot;robbed&amp;quot;. At this point, analysis of of Super Mario Bros 1 sounds like math challenge. First you look at inputs, video cues, followed by accurate emulation, dissection of CPU / RAM / VRAM up to code reverse engineering. Someone ACTUALLY suggested VRAM overflow to trigger ACE already, but as left open question.&lt;br&gt;Sounds like XIX century mathematician would be upset because someone used CPU to find / prove / calculate Traveling Salesman Problem. And god forbid finding some optimizations to reduce it from O(n) to O(log n)&lt;br&gt;&lt;br&gt;This is some extreme goalposting moving. You didn&amp;#039;t beat the game, because: &lt;br&gt;- warps were used&lt;br&gt;- abused the collision and game state check, i.e. flagpole glitch&lt;br&gt;- abused camera positioning &amp;quot;loading&amp;quot; the 4-2 vine into the pipe&lt;br&gt;- you used ACE to trigger &amp;quot;end game&amp;quot; sequence&lt;br&gt;- you used AI to explore and connect more dots in this &amp;quot;video game math domain&amp;quot;. Nuh-uh, search it for yourself!&lt;br&gt;AI just did exactly what they did on FDS with ACE exploit, but faster and in VRAM domain.&lt;p&gt;Original filename: smb2964.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798306036128419.png&#39;&gt;&lt;img alt=&#39;smb2964.png&#39; src=&#39;http://i.4cdn.org/v/1798306036128419s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T17:27:16Z</pubDate>
-    </item>
-    <item>
-      <title>[ 34] What went wrong with s&amp;box?</title>
-      <link>https://boards.4channel.org/v/thread/754608852/</link>
-      <description>What went wrong with s&amp;amp;box?&lt;p&gt;Original filename: GOON.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798300016500400.jpg&#39;&gt;&lt;img alt=&#39;GOON.jpg&#39; src=&#39;http://i.4cdn.org/v/1798300016500400s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T15:46:56Z</pubDate>
-    </item>
-    <item>
-      <title>[ 33] I know there&amp;#039;s a bazillion threads rn but we need to talk about this</title>
-      <link>https://boards.4channel.org/vp/thread/59809114/</link>
-      <description>I&amp;#039;m no game dev but realistically, how much would it take for Gamefreak to assign a couple people to make proper animations for riding Pokemon? A month, two maybe? It&amp;#039;s not like the roster&amp;#039;s gonna be 1000+ since the dexit&lt;br&gt;&lt;br&gt;It really pisses me off that they start FROM THE VERY CONCEPT PHASE as unambitious as possible, giving us this fucking loser rotom scooter shit.&lt;br&gt;That&amp;#039;s like one of the number 1 thing people want, to run around the region riding their pokemon and shit, it&amp;#039;s what almost redeemed the crap that was Let&amp;#039;s Go, the game could be just as bad as SV BUT AT LEAST Gamefreak would finally realise a fan&amp;#039;s dream.&lt;br&gt;&lt;br&gt;I think in general that&amp;#039;s what Pokemon games should strive to be, not the most GOTY material but just a recipe for cool shit involving Pokemon that weren&amp;#039;t possible before because hardware limiations, but instead we get neither. FUCK THIS COMPANY&lt;p&gt;Original filename: 1798190378099924.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1798297632442512.jpg&#39;&gt;&lt;img alt=&#39;1798190378099924.jpg&#39; src=&#39;http://i.4cdn.org/vp/1798297632442512s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T15:07:12Z</pubDate>
-    </item>
-    <item>
-      <title>[ 89] What the fuck is his problem?</title>
-      <link>https://boards.4channel.org/v/thread/754606553/</link>
-      <description>What the fuck is his problem?&lt;p&gt;Original filename: troonzen.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798296425181503.jpg&#39;&gt;&lt;img alt=&#39;troonzen.jpg&#39; src=&#39;http://i.4cdn.org/v/1798296425181503s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T14:47:05Z</pubDate>
-    </item>
-    <item>
-      <title>[ 36] Sysco is the most misunderstood cooking concept ever</title>
-      <link>https://boards.4channel.org/ck/thread/22345596/</link>
-      <description>Sysco is simply a supplier of restaurant ingredients and items. They can provide fresh ingredients up to the quality tier you want. Yes, they can provide low quality microwave shit, but that is only if the restaurant owner orders those items specifically. You can ask for the far higher quality items, enough so Michelin Star restaurants get supplied by Sysco.&lt;br&gt;If you want to complain about the decline of restaurants and them using premade shit you have to blame the restaurant owner being a cheap shithead, not the supplier who is doing what they say and can provide far better if they asked.&lt;p&gt;Original filename: 8a7aa1a90c5df6d.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1798296374468813.png&#39;&gt;&lt;img alt=&#39;8a7aa1a90c5df6d.png&#39; src=&#39;http://i.4cdn.org/ck/1798296374468813s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T14:46:14Z</pubDate>
-    </item>
-    <item>
-      <title>[257] NEW TEAM NINJA GAME DIRECTED BY YASUDA</title>
-      <link>https://boards.4channel.org/v/thread/754605864/</link>
-      <description>Nioh bros we fucking won!&lt;p&gt;Original filename: ew team ninja game.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798295141111166.png&#39;&gt;&lt;img alt=&#39;ew team ninja game.png&#39; src=&#39;http://i.4cdn.org/v/1798295141111166s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T14:25:41Z</pubDate>
-    </item>
-    <item>
-      <title>[ 37] /cric/</title>
-      <link>https://boards.4channel.org/sp/thread/159131793/</link>
-      <description>Boxing Day edition&lt;br&gt;&lt;br&gt;3rd session, Day 1 @ Centurion &lt;br&gt;&lt;br&gt;SA 206/6.&lt;br&gt;v ENG&lt;br&gt;&lt;br&gt;end of Day 1 @ Melbourne &lt;br&gt;&lt;br&gt;AUS 81/3.&lt;br&gt;v NZ&lt;p&gt;Original filename: IMG_8903.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798294390622507.jpg&#39;&gt;&lt;img alt=&#39;IMG_8903.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798294390622507s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T14:13:10Z</pubDate>
-    </item>
-    <item>
-      <title>[107] /nba/</title>
+      <title>[276] /nba/</title>
       <link>https://boards.4channel.org/sp/thread/159131412/</link>
       <description>Haley Van Lith Edition&lt;br&gt;&lt;br&gt;previous&lt;a href=&#34;/sp/thread/159124760#p159124760&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;159124760&lt;/a&gt;&lt;p&gt;Original filename: images (7).jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798289327718329.jpg&#39;&gt;&lt;img alt=&#39;images (7).jpg&#39; src=&#39;http://i.4cdn.org/sp/1798289327718329s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-26T12:48:47Z</pubDate>
     </item>
     <item>
-      <title>[ 31] Software engineering will cease to exist by 2028 due to AI. How are you plannin</title>
-      <link>https://boards.4channel.org/g/thread/110707273/</link>
-      <description>Software engineering will cease to exist by 2028 due to AI. How are you planning on re-skilling after you’re made redundant?&lt;p&gt;Original filename: IMG_5908.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798286576417634.jpg&#39;&gt;&lt;img alt=&#39;IMG_5908.jpg&#39; src=&#39;http://i.4cdn.org/g/1798286576417634s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>OCPD</author>
-      <pubDate>2026-12-26T12:02:56Z</pubDate>
-    </item>
-    <item>
-      <title>[208] &gt;over 30 million Palworld copies sold&#xD; &gt;no big movie&#xD; &gt;no anime&#xD; &gt;no sequel ann</title>
-      <link>https://boards.4channel.org/v/thread/754600914/</link>
-      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;over 30 million Palworld copies sold&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;no big movie&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;no anime&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;no sequel announcement&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;last update was very small and disappointing&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;just 2 silly meme spin offs nobody asked for and 1 of them might be an eternal april fools joke, not real.&lt;/span&gt;&lt;br&gt;You catch lightning in a bottle and then let it go? Why? It makes no sense. For the first time in history, an IP that can go toe to toe with Pokemon and they do nothing with it. Insane.&lt;p&gt;Original filename: comfy cat.mp4&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798284656019022.mp4&#39;&gt;&lt;img alt=&#39;comfy cat.mp4&#39; src=&#39;http://i.4cdn.org/v/1798284656019022s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 73] I&amp;#039;m surprised DC hasn&amp;#039;t given up on Wally West</title>
+      <link>https://boards.4channel.org/co/thread/156719909/</link>
+      <description>Barely anybody seems to be talking about the Ryan North run and Absolute Flash is pivoting to Titans to reignite interest.&lt;p&gt;Original filename: flash-running-quickly.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798281673245478.jpg&#39;&gt;&lt;img alt=&#39;flash-running-quickly.jpg&#39; src=&#39;http://i.4cdn.org/co/1798281673245478s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T11:30:56Z</pubDate>
+      <pubDate>2026-12-26T10:41:13Z</pubDate>
     </item>
     <item>
-      <title>[421] The Amazing Digital Circus: Sideshow</title>
-      <link>https://boards.4channel.org/co/thread/156719715/</link>
-      <description>Post-Christmas Special Edition&lt;br&gt;&lt;br&gt;Prev:&lt;br&gt;&lt;a href=&#34;/co/thread/156717272#p156717272&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;156717272&lt;/a&gt;&lt;p&gt;Original filename: Raggy and her horsies.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798276981516875.jpg&#39;&gt;&lt;img alt=&#39;Raggy and her horsies.jpg&#39; src=&#39;http://i.4cdn.org/co/1798276981516875s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T09:23:01Z</pubDate>
-    </item>
-    <item>
-      <title>[ 75] Florida is collapsing</title>
+      <title>[128] Florida is collapsing</title>
       <link>https://boards.4channel.org/biz/thread/63101883/</link>
       <description>&lt;p&gt;Original filename: Screenshot_20261225_234004_Chrome.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/biz/1798271062032352.jpg&#39;&gt;&lt;img alt=&#39;Screenshot_20261225_234004_Chrome.jpg&#39; src=&#39;http://i.4cdn.org/biz/1798271062032352s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-26T07:44:22Z</pubDate>
     </item>
     <item>
-      <title>[243] Hazbin Hotel</title>
+      <title>[ 71] /afl/</title>
+      <link>https://boards.4channel.org/sp/thread/159130069/</link>
+      <description>boxing day hangover edition&lt;p&gt;Original filename: me.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798262840835756.jpg&#39;&gt;&lt;img alt=&#39;me.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798262840835756s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T05:27:20Z</pubDate>
+    </item>
+    <item>
+      <title>[ 48] Is yt-dlp still the best way to download YouTube videos?</title>
+      <link>https://boards.4channel.org/g/thread/110705555/</link>
+      <description>Is yt-dlp still the best way to download YouTube videos?&lt;p&gt;Original filename: 1789488327915739.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798262246903325.jpg&#39;&gt;&lt;img alt=&#39;1789488327915739.jpg&#39; src=&#39;http://i.4cdn.org/g/1798262246903325s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-26T05:17:26Z</pubDate>
+    </item>
+    <item>
+      <title>[394] Hazbin Hotel</title>
       <link>https://boards.4channel.org/co/thread/156718671/</link>
       <description>Bone of my bone edition&lt;br&gt;&lt;br&gt;Previous: &lt;a href=&#34;/co/thread/156693754#p156693754&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;156693754&lt;/a&gt;&lt;br&gt;&lt;br&gt;Confused about the Lute!Eve thing? Start here: &lt;a href=&#39;https://x.com/lutesaurus/status/2097058277192528194&#39;&gt;https://x.com/lutesaurus/status/2097058277192528194&lt;/a&gt;&lt;p&gt;Original filename: HXXid1wWEAAvmJr.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798260191377896.jpg&#39;&gt;&lt;img alt=&#39;HXXid1wWEAAvmJr.jpg&#39; src=&#39;http://i.4cdn.org/co/1798260191377896s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-26T04:43:11Z</pubDate>
     </item>
     <item>
-      <title>[295] /nfl/ general - Cousin Eddie edition</title>
-      <link>https://boards.4channel.org/sp/thread/159129644/</link>
-      <description>Rams lose 13-20&lt;br&gt;&lt;br&gt;Preseason Super Bowl favorites o algo.&lt;p&gt;Original filename: Edward.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798259338452571.jpg&#39;&gt;&lt;img alt=&#39;Edward.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798259338452571s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-26T04:28:58Z</pubDate>
-    </item>
-    <item>
-      <title>[262] What’s the point doing anything now that AI exists?</title>
+      <title>[305] What’s the point doing anything now that AI exists?</title>
       <link>https://boards.4channel.org/g/thread/110704935/</link>
       <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;there’s no point building a career because 99% of jobs will be eliminated or ruined by AI&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;there’s no point learning any kind of skill or art form (drawing, playing an instrument, crafting anything, etc) because AI will do all of those things&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;there’s no point conversing on the internet anymore because everyone you interact with could just be an AI in disguise&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;there’s no point forming connections with humans IRL because eventually chatbots will replace real world socialisation for 99% of people (just like smartphones/internet already replaced the real world) and normies will just stop socialising IRL anymore&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;there’s no point consuming any media or trying to learn anything anymore because everything could now be an AI generated fake. you could read a “news article” about something that never even happened and all the “photographs” and “videos” of it are just made by AI&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;there’s no point getting excited for new video games or movies etc in the future because now they will all just be zero-effort AI slop generated to appeal to retards and third worlders&lt;/span&gt;&lt;br&gt;&lt;br&gt;Seriously what is the point anymore? The whole of human existence has been rendered pointless because of AI.&lt;br&gt;&lt;br&gt;I hate this new, fake and gay world. I wish I could go back to 2021 and earlier when none of this shit existed.&lt;p&gt;Original filename: IMG_2438.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798254272029066.png&#39;&gt;&lt;img alt=&#39;IMG_2438.png&#39; src=&#39;http://i.4cdn.org/g/1798254272029066s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-26T03:04:32Z</pubDate>
     </item>
     <item>
-      <title>[ 98] More Cartoon Network shows purged</title>
-      <link>https://boards.4channel.org/co/thread/156717841/</link>
-      <description>Jellystone, Ivandoe, Summer Camp Island&lt;p&gt;Original filename: HabdRjLW4AA_Wvd.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798253674599095.jpg&#39;&gt;&lt;img alt=&#39;HabdRjLW4AA_Wvd.jpg&#39; src=&#39;http://i.4cdn.org/co/1798253674599095s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[323] Why are mines so lethal in Casualties: Unknown?</title>
+      <link>https://boards.4channel.org/v/thread/754581852/</link>
+      <description>Why are mines so lethal in Casualties: Unknown?&lt;p&gt;Original filename: 4576490_139.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798249172083978.jpg&#39;&gt;&lt;img alt=&#39;4576490_139.jpg&#39; src=&#39;http://i.4cdn.org/v/1798249172083978s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T02:54:34Z</pubDate>
+      <pubDate>2026-12-26T01:39:32Z</pubDate>
     </item>
     <item>
-      <title>[120] Bloodstained: The Scarlet Engagement</title>
-      <link>https://boards.4channel.org/v/thread/754582602/</link>
-      <description>If the first Bloodstained was a Aria/Dawn clone.&lt;br&gt;And the second is a PoR clone.&lt;br&gt;&lt;br&gt;Does that mean the third will be an OoE clone?&lt;p&gt;Original filename: 1797565226251474.mp4&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798250263769746.mp4&#39;&gt;&lt;img alt=&#39;1797565226251474.mp4&#39; src=&#39;http://i.4cdn.org/v/1798250263769746s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 32] Putin signs decree for 286,000 conscripts amid warnings over NATO border buildup</title>
+      <link>https://boards.4channel.org/news/thread/1552001/</link>
+      <description>&lt;a href=&#39;https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report&#39;&gt;https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report&lt;/a&gt;&lt;br&gt;Russian President Vladimir Putin signed a decree Friday ordering 286,000 citizens conscripted for mandatory military service in 2027, a 10% jump, or 25,000 more conscripts than in 2026, according to The Moscow Times.&lt;br&gt;&lt;br&gt;The order instructs Russian authorities, regional executive bodies and draft commissions to hit targets under the year-round conscription system introduced in 2026. It arrived on Christmas Day as a U.S.-brokered holiday truce in Ukraine showed signs of fraying.&lt;br&gt;&lt;br&gt;At 286,000, the call-up would be Russia’s second-largest in a decade, trailing only 2025’s 295,000 recruits, a total that included 160,000 during the spring draft and 135,000 in the autumn. &lt;br&gt;&lt;br&gt;Conscription climbed from roughly 260,000 a year before the February 2022 invasion to 277,000 in 2023 and 283,000 in 2024, backed by electronic summons penalties including foreign travel bans and frozen bank accounts.&lt;p&gt;Original filename: file.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/news/1798246824031815.png&#39;&gt;&lt;img alt=&#39;file.png&#39; src=&#39;http://i.4cdn.org/news/1798246824031815s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T01:57:43Z</pubDate>
+      <pubDate>2026-12-26T01:00:24Z</pubDate>
     </item>
     <item>
-      <title>[178] /wjc/ - Day 1 Edition</title>
-      <link>https://boards.4channel.org/sp/thread/159127107/</link>
-      <description>Welcome back frens! &lt;br&gt;&lt;br&gt;Day 1 - December 26th (CST times)&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;CZE vs NOR @ 12 PM &lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;SWE vs FIN @ 2:30 PM &lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;CAN vs SUI @ 5 PM&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;USA vs GER @ 7:30 PM&lt;/span&gt;&lt;br&gt;&lt;br&gt;Tournament Info &lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.iihf.com/tournaments/2027/iihf-world-junior-championship-2027&#39;&gt;https://www.iihf.com/tournaments/2027/iihf-world-junior-championship-2027&lt;/a&gt;&lt;/span&gt;&lt;p&gt;Original filename: 1735321783031413.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798248656576591.jpg&#39;&gt;&lt;img alt=&#39;1735321783031413.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798248656576591s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 79] Rust programmer improves Windows file search by 185x speeds and massive memory savings</title>
+      <link>https://boards.4channel.org/g/thread/110703958/</link>
+      <description>&lt;a href=&#39;https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/&#39;&gt;https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://github.com/HuhDept/WinRust&#39;&gt;https://github.com/HuhDept/WinRust&lt;/a&gt;&lt;p&gt;Original filename: Screenshot 2026-12-25 at 18-09-55 Developer Rebuilds Windows Shell in Rust Slashing RAM Usage by 87_ and Delivering Up to 185x Faster File Searches.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798243839743812.png&#39;&gt;&lt;img alt=&#39;Screenshot 2026-12-25 at 18-09-55 Developer Rebuilds Windows Shell in Rust Slashing RAM Usage by 87_ and Delivering Up to 185x Faster File Searches.png&#39; src=&#39;http://i.4cdn.org/g/1798243839743812s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-26T01:30:56Z</pubDate>
+      <pubDate>2026-12-26T00:10:39Z</pubDate>
     </item>
     <item>
-      <title>[402] So apparently Dragon’s Dogma 2 is actually really fucking good and this gay a</title>
-      <link>https://boards.4channel.org/v/thread/754576131/</link>
-      <description>So apparently Dragon’s Dogma 2 is actually really fucking good and this gay ass board never told me. Wtf?&lt;p&gt;Original filename: 1a2af86fd8262-screenshotUrl.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798241310665497.jpg&#39;&gt;&lt;img alt=&#39;1a2af86fd8262-screenshotUrl.jpg&#39; src=&#39;http://i.4cdn.org/v/1798241310665497s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-25T23:28:30Z</pubDate>
-    </item>
-    <item>
-      <title>[357] /gane/ aka /heem/</title>
+      <title>[442] /gane/ aka /heem/</title>
       <link>https://boards.4channel.org/sp/thread/159124099/</link>
       <description>Fighter of the year edition&lt;br&gt;Ganevious &lt;a href=&#34;/sp/thread/159115193#p159115193&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;159115193&lt;/a&gt;&lt;p&gt;Original filename: gane destiny.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798240168225177.png&#39;&gt;&lt;img alt=&#39;gane destiny.png&#39; src=&#39;http://i.4cdn.org/sp/1798240168225177s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-25T23:09:28Z</pubDate>
     </item>
     <item>
-      <title>[399] Steam Winter Sale Thread</title>
-      <link>https://boards.4channel.org/v/thread/754575212/</link>
-      <description>Post hauls, r8 carts, bully fags who pay money for VNs, and remember to pop over to EpicGames ghost town to pick up your free game from Big Time Timmy Jim. Today&amp;#039;s is something about negroes looping&lt;p&gt;Original filename: Winter Sale 2026.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798240129051772.png&#39;&gt;&lt;img alt=&#39;Winter Sale 2026.png&#39; src=&#39;http://i.4cdn.org/v/1798240129051772s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[337] These are Digimon at the end of 2026</title>
+      <link>https://boards.4channel.org/v/thread/754572609/</link>
+      <description>These are Digimon at the end of 2026&lt;p&gt;Original filename: 1798081892836339.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798237154052290.jpg&#39;&gt;&lt;img alt=&#39;1798081892836339.jpg&#39; src=&#39;http://i.4cdn.org/v/1798237154052290s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-25T23:08:49Z</pubDate>
+      <pubDate>2026-12-25T22:19:14Z</pubDate>
     </item>
     <item>
-      <title>[302] What went wrong</title>
-      <link>https://boards.4channel.org/v/thread/754573015/</link>
-      <description>Is this the most astroturfed game in existence?&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;constantly see &amp;quot;people&amp;quot; talk it&amp;#039;s good&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;could be made by Claude in an afternoon&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;plays like absolute dogshit&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;literally a MOBA&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;woke character designs straight out of a DEI handbook&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;servers feel like a UN meeting&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;even xQc hates it &lt;a href=&#39;https://x.com/xQcRealm/status/2135843042485551245&#39;&gt;https://x.com/xQcRealm/status/2135843042485551245&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;somehow we&amp;#039;re supposed to believe this is the future of competitive gaming&lt;/span&gt;&lt;br&gt;&lt;br&gt;Who the fuck is actually playing this shit?&lt;p&gt;Original filename: 1797768530650321.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798237590257749.jpg&#39;&gt;&lt;img alt=&#39;1797768530650321.jpg&#39; src=&#39;http://i.4cdn.org/v/1798237590257749s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[131] US is becoming a teetotaler country and bourbon is dying as a result.&#xD; &#xD; Did th</title>
+      <link>https://boards.4channel.org/ck/thread/22344747/</link>
+      <description>US is becoming a teetotaler country and bourbon is dying as a result.&lt;br&gt;&lt;br&gt;Did the Temperance Movement win?&lt;p&gt;Original filename: 1768409284483797.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1798235785896271.png&#39;&gt;&lt;img alt=&#39;1768409284483797.png&#39; src=&#39;http://i.4cdn.org/ck/1798235785896271s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-25T22:26:30Z</pubDate>
+      <pubDate>2026-12-25T21:56:25Z</pubDate>
     </item>
     <item>
-      <title>[ 42] /dpt/ - Daily Programming Thread</title>
-      <link>https://boards.4channel.org/g/thread/110702197/</link>
-      <description>Previous Thread: &lt;a href=&#34;/g/thread/110658718#p110658718&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;110658718&lt;/a&gt;&lt;br&gt;&lt;br&gt;What are you working on, /g/?&lt;p&gt;Original filename: image.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798228262680688.jpg&#39;&gt;&lt;img alt=&#39;image.jpg&#39; src=&#39;http://i.4cdn.org/g/1798228262680688s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 47] ITT: lesser-known comic recs</title>
+      <link>https://boards.4channel.org/co/thread/156713889/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;following a suicide attempt, a college student becomes a vigilante after making a pact with a demon to kill at least one evil person each month&lt;/span&gt;&lt;br&gt;I picked this up after hearing positive things about it online, and although Brubaker&amp;#039;s writing occasionally veers into some insane leftard bullshit (&amp;quot;cops shoot innocent black kids and get away with it…&amp;quot; is unironically a line in the book), it&amp;#039;s pretty good.&lt;p&gt;Original filename: kill or be killed.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798222952255625.jpg&#39;&gt;&lt;img alt=&#39;kill or be killed.jpg&#39; src=&#39;http://i.4cdn.org/co/1798222952255625s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-25T19:51:02Z</pubDate>
+      <pubDate>2026-12-25T18:22:32Z</pubDate>
     </item>
     <item>
-      <title>[ 32] /ff/ fox friday</title>
-      <link>https://boards.4channel.org/vp/thread/59807966/</link>
-      <description>fucking nickers&lt;p&gt;Original filename: 1.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1798226424636596.jpg&#39;&gt;&lt;img alt=&#39;1.jpg&#39; src=&#39;http://i.4cdn.org/vp/1798226424636596s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 37] Maryland taxpayers funding in-state tuition for illegal immigrants</title>
+      <link>https://boards.4channel.org/news/thread/1551976/</link>
+      <description>&lt;a href=&#39;https://southernmarylandchronicle.com/2026/12/25/maryland-dream-act-lawsuit-dismissed-2026/&#39;&gt;https://southernmarylandchronicle.com/2026/12/25/maryland-dream-act-lawsuit-dismissed-2026/&lt;/a&gt;&lt;br&gt;&lt;br&gt;Federal Judge Dismisses Challenge to Maryland Dream Act&lt;br&gt;In-state tuition stays in place for eligible students without legal status, though an appeal is still possible&lt;br&gt;&lt;br&gt;BALTIMORE — Eligible Maryland high school graduates without legal immigration status can still pay in-state tuition after a federal judge dismissed the U.S. Justice Department’s challenge to the Maryland Dream Act.&lt;br&gt;&lt;br&gt;U.S. District Judge Stephanie Gallagher ruled Dec. 21. Attorney General Anthony G. Brown said the court found that federal law does not expressly override the Dream Act or a related residency policy of the Maryland Higher Education Commission.&lt;br&gt;&lt;br&gt;The Justice Department sued July 16. It relied on a federal law that bars giving undocumented residents college benefits based on residence in a state, and argued Maryland’s requirements work as a stand-in for residency.&lt;br&gt;&lt;br&gt;Gallagher disagreed. She found the requirements are “residence-neutral,” and noted that U.S. citizens who live outside Maryland could qualify under the same rules.&lt;p&gt;Original filename: native american illegal immigration.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/news/1798214503866859.jpg&#39;&gt;&lt;img alt=&#39;native american illegal immigration.jpg&#39; src=&#39;http://i.4cdn.org/news/1798214503866859s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-25T19:20:24Z</pubDate>
+      <pubDate>2026-12-25T16:01:43Z</pubDate>
     </item>
     <item>
-      <title>[225] /pcbg/- PC Building General</title>
-      <link>https://boards.4channel.org/g/thread/110701852/</link>
-      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;UPGRADE &amp;amp; BUILD ADVICE&lt;/span&gt;&lt;br&gt;Post build list or current specs including MONITOR: &lt;a href=&#39;https://pcpartpicker.com/&#39;&gt;https://pcpartpicker.com/&lt;/a&gt;&lt;br&gt;Provide specific use cases&lt;br&gt;State BUDGET and COUNTRY or you will NOT be helped&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;CASE&lt;/span&gt;&lt;br&gt;mATX: AP201, Lian Li A3/B4, XT M3&lt;br&gt;ATX: XT PRO (ULTRA), Lancool 207/217, Flux Pro, 4000D FRAME, X50, BF360 Flow, HAF II 500, Summit, Warthog RS&lt;br&gt;Dual Chamber: Y60/70, O11 Vision, Antec C8&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;CPU&lt;/span&gt;&lt;br&gt;Budget: 5600/X, 12400F&lt;br&gt;Entry level DDR5: 7500F, 7/9600/X, 225F&lt;br&gt;Gaming: 9850X3D, 9/7800X3D, 250K, 5800X3D&lt;br&gt;Workstation: 9950X/3D(2), 9900X/3D, 270K&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;COOLER&lt;/span&gt;&lt;br&gt;AIO: Thermalright Frozen Edge, Cooler Master Atmos, Lian Li GA II Lite, Nautilus RS, Silent Loop 3, NL-LC1&lt;br&gt;Dual tower: A620 PRO SE, Phantom Spirit, NH-D15 G2&lt;br&gt;ITX/&amp;gt;42mm RAM: Big Shuriken 4, Mugen 6 Dual Fan&lt;br&gt;&lt;br&gt;TIM: Duronaut, MX-7, PTM7950* (phase change), KryoSheet (graphene pad)&lt;br&gt;*Be wary of counterfeits&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;MOTHERBOARD&lt;/span&gt;&lt;br&gt;Avoid ASRock AM5 boards, CPU degradation issues still reported&lt;br&gt;Choose boards with ALC1220 audio codec when possible&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;RAM&lt;/span&gt;&lt;br&gt;Crucial RAM &amp;amp; SSD warranty offers refunds only, no replacements&lt;br&gt;DDR5: 2x16GB or 2x24GB, 6000CL30 (AMD), 6400CL32 (Intel)&lt;br&gt;Workstation: 2x 32GB (budget), 2x48GB or 2x64GB (high-end)&lt;br&gt;DDR4: 3200CL16, 3600CL18&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;SSD (update firmware)&lt;/span&gt;&lt;br&gt;DRAMless: (SN)7100, C925G, NM790&lt;br&gt;PCIe Gen 4.0: (SN)850X&lt;br&gt;Gen 5.0: (SN)8100&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;GPU&lt;/span&gt;&lt;br&gt;Buy the best one you&amp;#039;re willing to pay for&lt;br&gt;Avoid poor value entry-level GPUs&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;PSU&lt;/span&gt;&lt;br&gt;Buying guide:&lt;br&gt;&lt;a href=&#39;https://hwbusters.com/best_picks/best-atxv3-pcie5-ready-psus-picks-hardware-busters/&#39;&gt;https://hwbusters.com/best_picks/best-atxv3-pcie5-ready-psus-picks-hardware-busters/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;MONITOR&lt;/span&gt;&lt;br&gt;Check reviews &amp;amp; owner feedback&lt;br&gt;Budget: 165/180Hz IPS (24&amp;quot; 1080p / 27&amp;quot; 1440p)&lt;br&gt;HDR: discounted OLED or MiniLED (IPS/VA: motion clarity vs. contrast)&lt;br&gt;High-end: wait for brighter 2027 OLEDs /w stripe RGB subpixels&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;OS&lt;/span&gt;&lt;br&gt;Activate Windows @ &lt;a href=&#34;//boards.4chan.org/g/catalog#s=fwt&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;&amp;gt;/g/fwt&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;CASE FANS&lt;/span&gt;&lt;br&gt;Meta: Case with good stock PWM fans&lt;br&gt;Midrange: Pure Wings 3, Arctic P-Pro (5-pack, loud @ higher RPM)&lt;br&gt;High-end: Fractal Momentum, Noctua G2 (140mm or 120mm)&lt;br&gt;&lt;br&gt;Prev: &lt;a href=&#34;/g/thread/110687542#p110687542&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;110687542&lt;/a&gt;&lt;p&gt;Original filename: geforce.webm&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798225730071635.webm&#39;&gt;&lt;img alt=&#39;geforce.webm&#39; src=&#39;http://i.4cdn.org/g/1798225730071635s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 37] /reem/ formerly /box/</title>
+      <link>https://boards.4channel.org/sp/thread/159118204/</link>
+      <description>Previously &lt;a href=&#34;/sp/thread/159061845#p159061845&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;159061845&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;January 3rd&lt;/span&gt;&lt;br&gt;Armando Rabi vs. Eridson Garcia&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;January 11th&lt;/span&gt;&lt;br&gt;Rene Santiago vs. Shokichi Iwata&lt;br&gt;Mikito Nakano vs. Cristobal Lorente&lt;br&gt;Tenshin Nasukawa vs. Antonio Vargas&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;January 23rd DAZN&lt;/span&gt;&lt;br&gt;Janibek Alimkhanuly vs. Jacob Bank&lt;p&gt;Original filename: ylimeeh.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798187251797021.jpg&#39;&gt;&lt;img alt=&#39;ylimeeh.jpg&#39; src=&#39;http://i.4cdn.org/sp/1798187251797021s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-25T19:08:50Z</pubDate>
+      <pubDate>2026-12-25T08:27:31Z</pubDate>
     </item>
     <item>
-      <title>[469] Ragna/v/ 4 coming soon</title>
-      <link>https://boards.4channel.org/v/thread/754558151/</link>
-      <description>We are now only two week away from the start of the next Ragna/v/. The game begin in two weeks, releasing on January 8th.&lt;br&gt;&lt;br&gt;You are already able to register, download, log-in, reserve your character&amp;#039;s name AND pick out your cosmetics. The starting area is functioning as a waiting room ahead of release.&lt;br&gt;After the beta test from three weeks ago concluded, I spent some time adding a few missing features and fixing most of the issues reported during the test. For the most part, we&amp;#039;re now ready for release.&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;what is this?&lt;/span&gt;&lt;br&gt;Ragna/v/ is a Ragnarok Online private server made for 4chan users. There is no cash shop, no Discord and no chat moderation. We advertise exclusively within 4chan.&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;what is this game?&lt;/span&gt;&lt;br&gt;RO is an early 2000s Korean MMO designed around grinding and horizontal item progression, not quests hubs or treadmills. It&amp;#039;s got a class evolution system and plenty of build choices within classes.&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;I never played this game before&lt;/span&gt;&lt;br&gt;Many of our regulars are people who had never played RO before finding us. I&amp;#039;ve designed the server to be friendly to newcomers and you can always ask around for help.&lt;br&gt;&lt;br&gt;I&amp;#039;m quite autistic about documentation so here&amp;#039;s a link to a full document of all the relevant changes.&lt;br&gt;&lt;a href=&#39;https://rentry.org/ragnav&#39;&gt;https://rentry.org/ragnav&lt;/a&gt;&lt;p&gt;Original filename: file.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798220138903437.png&#39;&gt;&lt;img alt=&#39;file.png&#39; src=&#39;http://i.4cdn.org/v/1798220138903437s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anon Ragnadev</author>
-      <pubDate>2026-12-25T17:35:38Z</pubDate>
-    </item>
-    <item>
-      <title>[337] /mlb/ - feliz navidad edition</title>
-      <link>https://boards.4channel.org/sp/thread/159119484/</link>
-      <description>Previous: &lt;a href=&#34;/sp/thread/159107077#p159107077&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;159107077&lt;/a&gt;&lt;p&gt;Original filename: santa slider.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798218034493746.png&#39;&gt;&lt;img alt=&#39;santa slider.png&#39; src=&#39;http://i.4cdn.org/sp/1798218034493746s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 71] /mg/ - May General</title>
+      <link>https://boards.4channel.org/vp/thread/59807249/</link>
+      <description>Post Mays, Harukas, Sapphires, and her Pokémon, too!&lt;br&gt;(Please try to limit the AI slop)&lt;br&gt;&lt;br&gt;May OC:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://pastebin.com/VcBgtdQp&#39;&gt;https://pastebin.com/VcBgtdQp&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;May Identification Guide (in progress):&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://rentry.co/vp-mg-may-identification-guide&#39;&gt;https://rentry.co/vp-mg-may-identification-guide&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;OC Artwork Gallery:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://rentry.org/vp-mg-oc-fanart&#39;&gt;https://rentry.org/vp-mg-oc-fanart&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;OC Fanfiction Library:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://rentry.org/vp-mg-oc-fanfiction&#39;&gt;https://rentry.org/vp-mg-oc-fanfiction&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;/mg/ Anon&amp;#039;s Hoenn Anime Episodes Recap (in progress):&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://rentry.org/vp-mg-anime-recap-hoenn&#39;&gt;https://rentry.org/vp-mg-anime-recap-hoenn&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Game Resources/Assets Collection:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://rentry.org/vp-mg-game-assets&#39;&gt;https://rentry.org/vp-mg-game-assets&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Sapphire Birch page:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://rentry.org/vp-mg-sapphire-birch-pokespe&#39;&gt;https://rentry.org/vp-mg-sapphire-birch-pokespe&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Image Edit Gallery:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://rentry.org/vp-mg-oc-edits&#39;&gt;https://rentry.org/vp-mg-oc-edits&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Rentry Backups:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://pastebin.com/2UmEhtcF&#39;&gt;https://pastebin.com/2UmEhtcF&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Previous: &lt;a href=&#34;/vp/thread/59796100#p59796100&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;59796100&lt;/a&gt;&lt;p&gt;Original filename: 1798129403977569.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1798183059297185.png&#39;&gt;&lt;img alt=&#39;1798129403977569.png&#39; src=&#39;http://i.4cdn.org/vp/1798183059297185s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-25T17:00:34Z</pubDate>
+      <pubDate>2026-12-25T07:17:39Z</pubDate>
     </item>
     <item>
-      <title>[ 85] Oswald Official Trailer</title>
-      <link>https://boards.4channel.org/co/thread/156712518/</link>
-      <description>Only took 20 years after returning to Disney for Oswald to finally get to star in something&lt;br&gt;&lt;a href=&#39;https://www.youtube.com/watch?v=RUEoBAXjhls&#39;&gt;https://www.youtube.com/watch?v=RUEoBAXjhls&lt;/a&gt;&lt;p&gt;Original filename: 981726225_2070677486949822_4928451146303556178_n.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798212489083564.jpg&#39;&gt;&lt;img alt=&#39;981726225_2070677486949822_4928451146303556178_n.jpg&#39; src=&#39;http://i.4cdn.org/co/1798212489083564s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-25T15:28:09Z</pubDate>
-    </item>
-    <item>
-      <title>[ 80] I&#39;m gonna be honest, I prefer how tera looked, this may be the new ugliest gene</title>
-      <link>https://boards.4channel.org/vp/thread/59807492/</link>
-      <description>I&amp;#039;m gonna be honest, I prefer how tera looked, this may be the new ugliest generational gimmick.&lt;p&gt;Original filename: 1792128961911542.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1798200949047676.png&#39;&gt;&lt;img alt=&#39;1792128961911542.png&#39; src=&#39;http://i.4cdn.org/vp/1798200949047676s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-25T12:15:49Z</pubDate>
-    </item>
-    <item>
-      <title>[287] Why does /v/ like evil women?</title>
-      <link>https://boards.4channel.org/v/thread/754538384/</link>
-      <description>Why does /v/ like evil women?&lt;p&gt;Original filename: sf6 juri.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798182864430498.png&#39;&gt;&lt;img alt=&#39;sf6 juri.png&#39; src=&#39;http://i.4cdn.org/v/1798182864430498s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-25T07:14:24Z</pubDate>
-    </item>
-    <item>
-      <title>[239] Wind and Waves leak</title>
+      <title>[275] Wind and Waves leak</title>
       <link>https://boards.4channel.org/vp/thread/59807197/</link>
       <description>Why isn&amp;#039;t there a thread?&lt;br&gt;&lt;a href=&#39;https://x.com/CentroLeaks/status/2136326558231241003&#39;&gt;https://x.com/CentroLeaks/status/2136326558231241003&lt;/a&gt;&lt;p&gt;Original filename: 75785787.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1798180050465588.png&#39;&gt;&lt;img alt=&#39;75785787.png&#39; src=&#39;http://i.4cdn.org/vp/1798180050465588s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-25T06:27:30Z</pubDate>
     </item>
     <item>
-      <title>[186] /copalib/ - christmas edition</title>
+      <title>[239] Clara and the Below</title>
+      <link>https://boards.4channel.org/co/thread/156709804/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;Trailer out&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;0 Hype&lt;/span&gt;&lt;br&gt;&lt;br&gt;What the fuck guys I thought you would be on this. Looking to be DOA right now&lt;br&gt;&lt;br&gt;&lt;a href=&#39;https://www.youtube.com/watch?v=7CvCvv5Bv4M&#39;&gt;https://www.youtube.com/watch?v=7CvCvv5Bv4M&lt;/a&gt;&lt;p&gt;Original filename: clara.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798175723932010.png&#39;&gt;&lt;img alt=&#39;clara.png&#39; src=&#39;http://i.4cdn.org/co/1798175723932010s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>The Demon</author>
+      <pubDate>2026-12-25T05:15:23Z</pubDate>
+    </item>
+    <item>
+      <title>[248] /copalib/ - christmas edition</title>
       <link>https://boards.4channel.org/sp/thread/159117503/</link>
       <description>Previous: &lt;a href=&#34;/sp/thread/159098734#p159098734&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;159098734&lt;/a&gt;&lt;p&gt;Original filename: christmaswoman.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798172223621915.png&#39;&gt;&lt;img alt=&#39;christmaswoman.png&#39; src=&#39;http://i.4cdn.org/sp/1798172223621915s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-25T04:17:03Z</pubDate>
     </item>
     <item>
-      <title>[152] /iemg/ &amp;amp; /pmpg/ - In-Ear Monitor &amp;amp; Portable Music Player General</title>
-      <link>https://boards.4channel.org/g/thread/110693780/</link>
-      <description>Christmas edition&lt;br&gt;&lt;br&gt;How to request advice:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Budget&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Intended use (media, source, environment)&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Frequency response preference and music examples&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Past gear and your thoughts on them&lt;/span&gt;&lt;br&gt;&lt;br&gt;FAQ:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Where do I buy IEMs?&lt;/span&gt;&lt;br&gt;Amazon, Aliexpress, Linsoul, Hifigo, Shenzhenaudio&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Shopping Guide (IEMs, PMPs, Cables, Ear Tips, etc.):&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://consoomer-guide.pages.dev/&#39;&gt;https://consoomer-guide.pages.dev/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;/iemg/&amp;#039;s Journal:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://iemgazette.pages.dev/&#39;&gt;https://iemgazette.pages.dev/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;EQ Guide (EQ 101, Targets, Myths &amp;amp; Misconceptions, Papers, etc.):&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://iem-eq-guide.pages.dev/&#39;&gt;https://iem-eq-guide.pages.dev/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Measurements:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://iem-eq-guide.pages.dev/measurement-databases/&#39;&gt;https://iem-eq-guide.pages.dev/measurement-databases/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Budget Wire Over-Ear IEMs:&lt;/span&gt;&lt;br&gt;• Tanchjim Bunny DSP (Mild U/5-Band PEQ) - $22&lt;br&gt;• Tangzu Wan&amp;#039;er S.G 2 (mild V) - $20&lt;br&gt;• EPZ Q1 Pro (V-shape) - $35&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Bullet IEMs:&lt;/span&gt;&lt;br&gt;• Tanchjim Zero Ultima DSP (Mild U/5-Band PEQ) - $22&lt;br&gt;• Sony IER-EX15C (Warm/Dark) - $30&lt;br&gt;• Etymotic ER2XR (Towards Neutral) - $140&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Flathead Earbuds:&lt;/span&gt;&lt;br&gt;• NICEHCK Vido (Warm) - $5&lt;br&gt;• Yincrow X6 (Warm) - $10&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;USB-C DACs:&lt;/span&gt;&lt;br&gt;• JCally JM6 (Non Pro) / CX Pro - $8&lt;br&gt;• JadeAudio JIEZI (10-Band PEQ) - $18&lt;br&gt;• TRN Black Pearl (10-Band PEQ) - $38&lt;br&gt;• Qudelix 5K Plus (30-Band PEQ/GEQ) - $139&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;PMPs:&lt;/span&gt;&lt;br&gt;• HiBy R1 - $85&lt;br&gt;• HiBy M300 - $200&lt;br&gt;• TempoTec V1 - $110&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;AVOID USING:&lt;/span&gt;&lt;br&gt;• Mainboard audio when using multi-driver pos&lt;br&gt;&lt;br&gt;Previous Thread: &lt;a href=&#34;/g/thread/110675769#p110675769&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;110675769&lt;/a&gt;&lt;p&gt;Original filename: 1785182312165762.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1798133504210169.jpg&#39;&gt;&lt;img alt=&#39;1785182312165762.jpg&#39; src=&#39;http://i.4cdn.org/g/1798133504210169s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 30] Bimbomon - A Pokemon Quest!</title>
+      <link>https://boards.4channel.org/vp/thread/59806849/</link>
+      <description>Hello, everyone! It&amp;#039;s time for some fun!&lt;br&gt;Give suggestions on how the story should continue!&lt;p&gt;Original filename: part1.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1798159541164154.jpg&#39;&gt;&lt;img alt=&#39;part1.jpg&#39; src=&#39;http://i.4cdn.org/vp/1798159541164154s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-24T17:31:44Z</pubDate>
+      <pubDate>2026-12-25T00:45:41Z</pubDate>
     </item>
     <item>
-      <title>[443] Blue Archive</title>
-      <link>https://boards.4channel.org/v/thread/754502205/</link>
-      <description>Happy Blue Archive Christmas&lt;p&gt;Original filename: HaS9ZPfacAAhLWP.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/v/1798133399094396.jpg&#39;&gt;&lt;img alt=&#39;HaS9ZPfacAAhLWP.jpg&#39; src=&#39;http://i.4cdn.org/v/1798133399094396s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-24T17:29:59Z</pubDate>
-    </item>
-    <item>
-      <title>[212] /pmg/ - Precious Metals General</title>
+      <title>[257] /pmg/ - Precious Metals General</title>
       <link>https://boards.4channel.org/biz/thread/63099343/</link>
       <description>Season&amp;#039;s Greetings Edition&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Why precious metals?&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/i3S4rl6ehiI&#39;&gt;https://youtu.be/i3S4rl6ehiI&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/gksenA5Al_A&#39;&gt;https://youtu.be/gksenA5Al_A&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/FI7NnOg2rxo&#39;&gt;https://youtu.be/FI7NnOg2rxo&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Huge deficits in minerals such as silver by 2050 inevitable&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/iibsrDXdEos&#39;&gt;https://youtu.be/iibsrDXdEos&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Bullion dealers&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://libertycoin.com&#39;&gt;https://libertycoin.com&lt;/a&gt; (US)&lt;br&gt;&lt;a href=&#39;https://www.chards.co.uk&#39;&gt;https://www.chards.co.uk&lt;/a&gt; (EU/UK)&lt;br&gt;&lt;a href=&#39;https://www.silburycoins.co.uk&#39;&gt;https://www.silburycoins.co.uk&lt;/a&gt; (Ancient)&lt;br&gt;&lt;a href=&#39;https://www.luciteria.com&#39;&gt;https://www.luciteria.com&lt;/a&gt; (Most elements)&lt;br&gt;&lt;a href=&#39;https://www.ma-shops.com&#39;&gt;https://www.ma-shops.com&lt;/a&gt; (Numismatics)&lt;br&gt;&lt;a href=&#39;https://www.goldeneaglecoin.com&#39;&gt;https://www.goldeneaglecoin.com&lt;/a&gt; (US)&lt;br&gt;&lt;a href=&#39;https://www.bullionbrother.com&#39;&gt;https://www.bullionbrother.com&lt;/a&gt; (US)&lt;br&gt;&lt;a href=&#39;https://thecoinshoppe.com&#39;&gt;https://thecoinshoppe.com&lt;/a&gt; (Canada/US)&lt;br&gt;&lt;a href=&#39;https://prospectorsgoldandgems.com&#39;&gt;https://prospectorsgoldandgems.com&lt;/a&gt; (US)&lt;br&gt;more at:&lt;a href=&#39;https://pastebin.com/gZfZHtNE&#39;&gt;https://pastebin.com/gZfZHtNE&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Numismatic search&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://en.numista.com/catalogue&#39;&gt;https://en.numista.com/catalogue&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.ngccoin.com/price-guide/world&#39;&gt;https://www.ngccoin.com/price-guide/world&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;News and graphs&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://numismag.com/en/home-en&#39;&gt;https://numismag.com/en/home-en&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://silverseek.com&#39;&gt;https://silverseek.com&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.silverdoctors.com&#39;&gt;https://www.silverdoctors.com&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.mining.com&#39;&gt;https://www.mining.com&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://silverbacksnakes.io/finance/silver&#39;&gt;https://silverbacksnakes.io/finance/silver&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.gold.org/goldhub/data/gold-reserves-by-country&#39;&gt;https://www.gold.org/goldhub/data/gold-reserves-by-country&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Compare&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://findbullionprices.com&#39;&gt;https://findbullionprices.com&lt;/a&gt; (US)&lt;br&gt;&lt;a href=&#39;https://eu.compare.pm&#39;&gt;https://eu.compare.pm&lt;/a&gt; (EU)&lt;br&gt;&lt;a href=&#39;https://www.gold.de/aufgeldtabelle&#39;&gt;https://www.gold.de/aufgeldtabelle&lt;/a&gt; (DE/EU)&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Resources&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.jmbullion.com/ultimate-guide-to-90-silver-coins&#39;&gt;https://www.jmbullion.com/ultimate-guide-to-90-silver-coins&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://kevinsworkbench.com/junksilverguide&#39;&gt;https://kevinsworkbench.com/junksilverguide&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.coinflation.com&#39;&gt;https://www.coinflation.com&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;http://coinapps.com&#39;&gt;http://coinapps.com&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://erikasgrig.com/calculators/rpi-calculator-inflation&#39;&gt;https://erikasgrig.com/calculators/rpi-calculator-inflation&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://learn.apmex.com/buying-guide/buying-in-the-usa&#39;&gt;https://learn.apmex.com/buying-guide/buying-in-the-usa&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/5aLmWUUK&#39;&gt;https://pastebin.com/5aLmWUUK&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Prospecting&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/ZCL6FKQZyoM&#39;&gt;https://youtu.be/ZCL6FKQZyoM&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.usgs.gov/programs/mineral-resources-program/science&#39;&gt;https://www.usgs.gov/programs/mineral-resources-program/science&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.mndm.gov.on.ca/en/news/mines-and-minerals&#39;&gt;https://www.mndm.gov.on.ca/en/news/mines-and-minerals&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.amazon.ca/Gold-Creeks-Ghostowns-British-Columbia/dp/088839988X&#39;&gt;https://www.amazon.ca/Gold-Creeks-Ghostowns-British-Columbia/dp/088839988X&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.nuggetsbygrant.com&#39;&gt;https://www.nuggetsbygrant.com&lt;/a&gt; (raw nuggets)&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Nitric acid, magnets, and ping test&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/3mg9YcAShTo&#39;&gt;https://youtu.be/3mg9YcAShTo&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/NgSXg-WOEVY&#39;&gt;https://youtu.be/NgSXg-WOEVY&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/2ymGAyKAg-k&#39;&gt;https://youtu.be/2ymGAyKAg-k&lt;/a&gt;&lt;br&gt;&lt;br&gt;previous thread: &lt;a href=&#34;/biz/thread/63090817#p63090817&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;63090817&lt;/a&gt;&lt;p&gt;Original filename: CutSaw_NutcrackerSnowflake.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/biz/1798132380601383.jpg&#39;&gt;&lt;img alt=&#39;CutSaw_NutcrackerSnowflake.jpg&#39; src=&#39;http://i.4cdn.org/biz/1798132380601383s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-24T17:13:00Z</pubDate>
     </item>
     <item>
-      <title>[125] /cyc/ - general</title>
-      <link>https://boards.4channel.org/sp/thread/159111545/</link>
-      <description>/CYC/-Mas edition &lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;CX races&lt;/span&gt;&lt;br&gt;25.12 Superprestige Heusden-Zolder (C1)&lt;br&gt;26.12 UCI World Cup Gavere (CDM)&lt;br&gt;27.12 UCI World Cup Namur (CDM)&lt;br&gt;29.12 UCI World Cup Besançon (CDM)&lt;br&gt;30.12 Superprestige Diegem (C1)&lt;br&gt;01.01 X2O Trofee Baal - GP Sven Nys (C1)&lt;br&gt;02.01 Superprestige Gullegem (C1)&lt;br&gt;03.01 UCI World Cup Zonhoven (CDM)&lt;br&gt;10.01 National Championships (CN)&lt;br&gt;17.01 UCI World Cup Benidorm (CDM)&lt;br&gt;23.01 UCI World Cup Hamme (CDM)&lt;br&gt;24.01 UCI World Cup Hoogerheide (CDM)&lt;br&gt;31.01 UCI World Championships Oostende (CM)&lt;br&gt;03.02 HG Cross Maldegem - Parkcross (C2)&lt;br&gt;07.02 X2O Trofee Lille - Krawatencross (C1)&lt;br&gt;13.02 HG Cross Sint-Niklaas - Waaslandcross (C2)&lt;br&gt;14.02 X2O Trofee Brussels - Brussels Universities Cyclocross (C1)&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Upcoming road races&lt;/span&gt;&lt;br&gt;14.01 - 17.01 Vuelta Ciclista a Canarias 2.1&lt;br&gt;17.01 Clásica de la República 1.1&lt;br&gt;19.01 - 24.01 Santos Tour Down Under 2.UWT&lt;br&gt;19.01 - 23.01 MEX Tour 2.1&lt;br&gt;22.01 - 24.01 Santos Women&amp;#039;s Tour Down Under 2.WWT&lt;br&gt;22.01 Classica Camp de Morvedre 1.1 &lt;br&gt;23.01 Gran Premio Castellón - Ruta de la Cerámica 1.1&lt;br&gt;23.01 - 25.01 Challenge Ciclista Mallorca Feminina 1.1&lt;br&gt;24.01 Clàssica Comunitat Valenciana - Gran Premi València 1.1&lt;br&gt;25.01 - 29.01 AlUla Tour 2.Pro &lt;br&gt;26.01 - 31.01 Tour Colombia 2.1 &lt;br&gt;26.01 - 31.01 Pune Grand Tour 2.1 &lt;br&gt;27.01 Surf Coast Classic - Women 1.Pro&lt;br&gt;27.01 - 31.01 Challenge Ciclista Mallorca 1.1&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Mecha-Rusbert&amp;#039;s webm folders:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/jWe5Hrhn&#39;&gt;https://pastebin.com/jWe5Hrhn&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Bert van Koers&amp;#039; ciclismo quizzes:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.sporcle.com/user/Bert_van_Koers/quizzes/&#39;&gt;https://www.sporcle.com/user/Bert_van_Koers/quizzes/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Races info:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.procyclingstats.com/&#39;&gt;https://www.procyclingstats.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://firstcycling.com/&#39;&gt;https://firstcycling.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;CX races info:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://cyclocross24.com/&#39;&gt;https://cyclocross24.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Free streams:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://cyclingtiz.live/&#39;&gt;https://cyclingtiz.live/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://thedaddy.li/&#39;&gt;https://thedaddy.li/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Velodrama league code:&lt;/span&gt;&lt;br&gt;51196855&lt;br&gt;&lt;br&gt;Previous thread:&lt;br&gt;&lt;a href=&#34;/sp/thread/158985916#p158985916&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;158985916&lt;/a&gt;&lt;p&gt;Original filename: 2023-07-15 21-21-46.webm&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1798094553711043.webm&#39;&gt;&lt;img alt=&#39;2023-07-15 21-21-46.webm&#39; src=&#39;http://i.4cdn.org/sp/1798094553711043s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 63] Realistically, how does this end?</title>
+      <link>https://boards.4channel.org/biz/thread/63098239/</link>
+      <description>Realistically, how does this end?&lt;p&gt;Original filename: Screenshot_20261223_223841_Chrome.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/biz/1798087306287292.jpg&#39;&gt;&lt;img alt=&#39;Screenshot_20261223_223841_Chrome.jpg&#39; src=&#39;http://i.4cdn.org/biz/1798087306287292s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-24T06:42:33Z</pubDate>
+      <pubDate>2026-12-24T04:41:46Z</pubDate>
     </item>
     <item>
-      <title>[107] /GME/ - Nintendo 64! Edition</title>
+      <title>[136] /GME/ - Nintendo 64! Edition</title>
       <link>https://boards.4channel.org/biz/thread/63098008/</link>
       <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;Basic Information&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;gme.cac site redacted due to aids&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://finra-markets.morningstar.com/MarketData/EquityOptions/detail.jsp?query=14%3A0P000002CH&#39;&gt;https://finra-markets.morningstar.com/MarketData/EquityOptions/detail.jsp?query=14%3A0P000002CH&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://gmetimeline.com&#39;&gt;https://gmetimeline.com&lt;/a&gt; (up to 2021)&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Daily reminder&lt;/span&gt;&lt;br&gt;s[Kek Melvies]bzilp4&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Mandatory study time&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;The Everything Short&lt;/span&gt;&lt;br&gt;reddit.com/mgucv2&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;^watch-along&lt;/span&gt;&lt;br&gt;youtu.be/AaalT8rn9lc&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Naked Short Selling and Systemic Risk&lt;/span&gt;&lt;br&gt;youtu.be/FCiL4v7_z9E&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Failure to deliver&lt;/span&gt;&lt;br&gt;youtu.be/I0WXg5T3cBE&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;GameStop Investor Site&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;SEC 10-K Annual report FY25 &amp;amp; &amp;#039;26 Proxy Statement&lt;/span&gt;&lt;br&gt;news.gamestop.com/annual-meeting/&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;What will happen if Citadel becomes insolvent?&lt;/span&gt;&lt;br&gt;DTCC with 60T USD, will pay as the final boss with FDIC as the insurance&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Real-Time Trades&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.nasdaq.com/market-activity/stocks/GME/latest-real-time-trades&#39;&gt;https://www.nasdaq.com/market-activity/stocks/GME/latest-real-time-trades&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://eresearch.fidelity.com/eresearch/gotoBL/fidelityTopOrders.jhtml&#39;&gt;https://eresearch.fidelity.com/eresearch/gotoBL/fidelityTopOrders.jhtml&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Current Trade Halts + Short Restrictions&lt;/span&gt;&lt;br&gt;nasdaqtrader.com/Trader.aspx?id=TradeHalts&lt;br&gt;nyse.com/markets/nyse-arca/notices&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;All other news/DDs/etc&lt;/span&gt;&lt;br&gt;en.wikipedia.org/wiki/Stag_hunt&lt;br&gt;&lt;a href=&#39;https://prospect.org/power/how-the-gamestop-hustle-worked&#39;&gt;https://prospect.org/power/how-the-gamestop-hustle-worked&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://computershared.net/?bot=drsbot&#39;&gt;https://computershared.net/?bot=drsbot&lt;/a&gt;&lt;br&gt;DRS Guide:&lt;br&gt;reddit.com/ptvaka&lt;br&gt;Avoid DSPP (more information under legacy links):&lt;br&gt;sec.gov/about/reports-publications/investor-publications/holding-your-securities-get-the-facts&lt;br&gt;HF/broker class action lawsuit evidence:&lt;br&gt;storage.courtlistener.com/recap/gov.uscourts.flsd.590042/gov.uscourts.flsd.590042.416.0.pdf&lt;br&gt;SEC GME/meme stocks report:&lt;br&gt;sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf&lt;br&gt;&lt;br&gt;DD Compilation:&lt;br&gt;reddit.com/mnss65&lt;br&gt;Quarterly Movements, Equity Total Return Swaps, DOOMPs, ITM CALLs, Short Interest, and Futures Roll Periods:&lt;br&gt;reddit.com/pb22oj&lt;br&gt;Cellar Boxing:&lt;br&gt;reddit.com/pmj9yk&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Temporary alliance with reddit and Jaws to take down other sharks, we can go back to hating each other later&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;reddit DDs don&amp;#039;t take them for fact use your brain&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Check your broker and clearing house to ensure you&amp;#039;re not rugpulled&lt;/span&gt;&lt;br&gt;&lt;br&gt;Last time on /GME/: &lt;a href=&#34;/biz/thread/63085280#p63085280&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;63085280&lt;/a&gt;&lt;br&gt;&lt;br&gt;As always:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;sneed hedgies&lt;/span&gt;&lt;p&gt;Original filename: NINTENDO SIXTY.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/biz/1798078431870254.jpg&#39;&gt;&lt;img alt=&#39;NINTENDO SIXTY.jpg&#39; src=&#39;http://i.4cdn.org/biz/1798078431870254s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-24T02:13:51Z</pubDate>
     </item>
     <item>
-      <title>[149] &#34;We do things a little differently around here.&#34;</title>
-      <link>https://boards.4channel.org/ck/thread/22342401/</link>
-      <description>&amp;quot;We do things a little differently around here.&amp;quot;&lt;p&gt;Original filename: d15.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1798075743788475.png&#39;&gt;&lt;img alt=&#39;d15.png&#39; src=&#39;http://i.4cdn.org/ck/1798075743788475s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 98] /wg/ whiskey general&#xD; &#xD; Christmas edition &#xD; &#xD; What special bottles are you open</title>
+      <link>https://boards.4channel.org/ck/thread/22342443/</link>
+      <description>/wg/ whiskey general&lt;br&gt;&lt;br&gt;Christmas edition &lt;br&gt;&lt;br&gt;What special bottles are you opening for the holidays? &lt;br&gt;&lt;br&gt;What are you merry gentlemen drinking right now?&lt;p&gt;Original filename: IMG_8302.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1798077211923944.jpg&#39;&gt;&lt;img alt=&#39;IMG_8302.jpg&#39; src=&#39;http://i.4cdn.org/ck/1798077211923944s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-24T01:29:03Z</pubDate>
+      <pubDate>2026-12-24T01:53:31Z</pubDate>
     </item>
     <item>
-      <title>[423] /co/ Holiday Cheer Thread #12</title>
-      <link>https://boards.4channel.org/co/thread/156695931/</link>
-      <description>The days grow colder, the nights grow longer. That means /co/ Christmas cheer is coming to town. Grab some cocoa, turn on the Christmas music, get comfy, and hang out with some /co/mrades as we share stories and get into the holiday spirit.&lt;br&gt;&lt;br&gt;Make merry, have a joyful time, share some stories, read some storytimes!&lt;br&gt;&lt;br&gt;Old thread: &lt;a href=&#34;/co/thread/156672151#p156672151&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;156672151&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;s&gt;&lt;a href=&#39;https://pastebin.com/hcxtjzJC&#39;&gt;https://pastebin.com/hcxtjzJC&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/uehF53Pn&#39;&gt;https://pastebin.com/uehF53Pn&lt;/a&gt;&lt;/s&gt;&lt;p&gt;Original filename: DvN0PNWXQAAI-XL.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798062290425536.png&#39;&gt;&lt;img alt=&#39;DvN0PNWXQAAI-XL.png&#39; src=&#39;http://i.4cdn.org/co/1798062290425536s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[399] /co/ General Drawthread</title>
+      <link>https://boards.4channel.org/co/thread/156691677/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;Keep requests /co/ related and keep them concise.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Provide references for all requested characters and keep them to one image/post.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Don&amp;#039;t bump or &amp;quot;second&amp;quot;, &amp;quot;third&amp;quot;, etc. requests.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Be patient and take it easy! Don&amp;#039;t forget to check the booru to see if your request was filled.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Do not complain about not getting a drawing, no one is entitled to a request delivery.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;No spam, no begging.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;General OC discussion belongs in &amp;quot;Work on your art&amp;quot; and the Donut Steel threads.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;However, OC requests are allowed as long as they aren&amp;#039;t /trash/ material or fanfiction. If it&amp;#039;s not /coc/ you must provide a link to the comic or cartoon.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Keep art critique short, otherwise take it to the Batman thread or go to &lt;/span&gt;&lt;a href=&#34;//boards.4chan.org/ic/&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;&amp;gt;/ic/&lt;/a&gt;.&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;If a post breaks the rules, DO report and hide it. DON&amp;#039;T respond to it.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Don&amp;#039;t post reaction images. They eat up the image limit.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;No AI deliveries, no AI discussion. Take them where they&amp;#039;re wanted.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;To make the new Drawthread, wait for page 10 at bump limit.&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Drawfriends, don&amp;#039;t hold back.&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Have fun!&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Collection of Deliveries:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://co.llection.pics/&#39;&gt;https://co.llection.pics/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Drawfriends Gallery List:&lt;/span&gt;&lt;br&gt;rentry.org/txf8t&lt;br&gt;&lt;br&gt;NSFW deliveries and requests should be posted in:&lt;br&gt;&lt;a href=&#34;//boards.4chan.org/aco/catalog#s=drawthread&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;&amp;gt;/aco/drawthread&lt;/a&gt; (general, alternative, OC) or &lt;a href=&#34;//boards.4chan.org/i/thread/795305#p795305&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;&amp;gt;/i/795305&lt;/a&gt; or hosted offsite.&lt;br&gt;&lt;br&gt;Previous: &lt;a href=&#34;/co/thread/156654653#p156654653&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;156654653&lt;/a&gt;&lt;p&gt;Original filename: Holiday Drawthread.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798037655696415.png&#39;&gt;&lt;img alt=&#39;Holiday Drawthread.png&#39; src=&#39;http://i.4cdn.org/co/1798037655696415s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-23T21:44:50Z</pubDate>
+      <pubDate>2026-12-23T14:54:15Z</pubDate>
     </item>
     <item>
-      <title>[187] AO3</title>
-      <link>https://boards.4channel.org/co/thread/156689016/</link>
-      <description>Goonlords assemble. Plug your accounts, give recommendations, writing advice etc.&lt;p&gt;Original filename: 1797283777911208.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1798005543883867.jpg&#39;&gt;&lt;img alt=&#39;1797283777911208.jpg&#39; src=&#39;http://i.4cdn.org/co/1798005543883867s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-23T05:59:03Z</pubDate>
+      <title>[ 41] This is what peak jewish (the superior race) genes look like. (im jewish). Jews</title>
+      <link>https://boards.4channel.org/biz/thread/63095578/</link>
+      <description>This is what peak jewish (the superior race) genes look like. (im jewish). Jews should control Super Intelligence&lt;p&gt;Original filename: HaJg5u0WYAAjvWq.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/biz/1798017920772536.jpg&#39;&gt;&lt;img alt=&#39;HaJg5u0WYAAjvWq.jpg&#39; src=&#39;http://i.4cdn.org/biz/1798017920772536s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>OCPD</author>
+      <pubDate>2026-12-23T09:25:20Z</pubDate>
     </item>
     <item>
-      <title>[ 55] Why is European pizza so bland?</title>
-      <link>https://boards.4channel.org/ck/thread/22340989/</link>
-      <description>Why is European pizza so bland?&lt;p&gt;Original filename: Neapolitan_pizza_at_Trappica_(48701940197).jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1797990322666510.jpg&#39;&gt;&lt;img alt=&#39;Neapolitan_pizza_at_Trappica_(48701940197).jpg&#39; src=&#39;http://i.4cdn.org/ck/1797990322666510s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 83] •Beef Rib Roast&#xD; •Ham &amp; Bean (or pea) Soup&#xD; •Roast Duck&#xD; •Pizza&#xD; •Cal</title>
+      <link>https://boards.4channel.org/ck/thread/22341178/</link>
+      <description>•Beef Rib Roast&lt;br&gt;•Ham &amp;amp; Bean (or pea) Soup&lt;br&gt;•Roast Duck&lt;br&gt;•Pizza&lt;br&gt;•Calf Liver &amp;amp; Onions&lt;br&gt;•Soups, Steaks, Seafood, etc...&lt;p&gt;Original filename: image2.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1797998945656329.jpg&#39;&gt;&lt;img alt=&#39;image2.jpg&#39; src=&#39;http://i.4cdn.org/ck/1797998945656329s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-23T01:45:22Z</pubDate>
+      <pubDate>2026-12-23T04:09:05Z</pubDate>
     </item>
     <item>
-      <title>[ 65] /dg/ - Dawn General</title>
-      <link>https://boards.4channel.org/vp/thread/59802447/</link>
-      <description>The general for all things Dawn and her other incarnations.&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Dawn Visual Novel by Anon&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://vnanon.itch.io/a-new-dawn&#39;&gt;https://vnanon.itch.io/a-new-dawn&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://vndb.org/v31788&#39;&gt;https://vndb.org/v31788&lt;/a&gt;&lt;br&gt;Walkthrough: &lt;a href=&#39;https://rentry.org/anewdawnwalkthrough1_0&#39;&gt;https://rentry.org/anewdawnwalkthrough1_0&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;VN Extra&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://vnanon.itch.io/a-new-dawn/devlog/446571/5-minute-morning&#39;&gt;https://vnanon.itch.io/a-new-dawn/devlog/446571/5-minute-morning&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Dawn Screencaps and Scans&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/bLPq22Yr&#39;&gt;https://pastebin.com/bLPq22Yr&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/ZcpQqYi4&#39;&gt;https://pastebin.com/ZcpQqYi4&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Diamond &amp;amp; Pearl CD Music Rips&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/4SNG8qp5&#39;&gt;https://pastebin.com/4SNG8qp5&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Additional OC (High Touch! TL, A Dawning Duet)&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/LvBTu0sa&#39;&gt;https://pastebin.com/LvBTu0sa&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;[DawnSubs] DP001 &amp;amp; 002&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://mega.nz/folder/v4sDyBKI#XIaZ_Re1djJHjfuxDxp5Vg&#39;&gt;https://mega.nz/folder/v4sDyBKI#XIaZ_Re1djJHjfuxDxp5Vg&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Dawn Nude Mod for PLA&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://mega.nz/folder/8rMwACYI#lN8kc4fbrmMs4TNJSdbq1A&#39;&gt;https://mega.nz/folder/8rMwACYI#lN8kc4fbrmMs4TNJSdbq1A&lt;/a&gt;&lt;br&gt;&lt;br&gt;Previous: &lt;a href=&#34;/vp/thread/59775678#p59775678&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;59775678&lt;/a&gt;&lt;p&gt;Original filename: 153559823_p0.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797959907697350.png&#39;&gt;&lt;img alt=&#39;153559823_p0.png&#39; src=&#39;http://i.4cdn.org/vp/1797959907697350s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-22T17:18:27Z</pubDate>
-    </item>
-    <item>
-      <title>[ 66] Russia is grooming teenage girls to femdom kill Ukrainian and foreign volunteer soldiers in</title>
+      <title>[ 67] Russia is grooming teenage girls to femdom kill Ukrainian and foreign volunteer soldiers in</title>
       <link>https://boards.4channel.org/news/thread/1551693/</link>
       <description>Both Ukrainian soldiers and foreigners fighting for Ukraine have been seduced and killed by underage teenage girls (14-16 year olds) by strangling with cables, poison and other methods on orders from Russian FSB.&lt;br&gt;&lt;br&gt;&lt;a href=&#39;https://www.bbc.co.uk/news/articles/ck86824g8351o&#39;&gt;https://www.bbc.co.uk/news/articles/ck86824g8351o&lt;/a&gt;&lt;br&gt;&lt;br&gt;When a Ukrainian soldier named Serhiy was found strangled in a rented flat earlier this year, the murder inquiry led investigators to uncover a macabre campaign involving Russian secret agents grooming vulnerable teenage girls.&lt;br&gt;&lt;br&gt;A girl who was barely 14 was soon arrested and found to have taken orders from a Russian she had met on the Telegram app.&lt;br&gt;&lt;br&gt;Serhiy&amp;#039;s poisoning in the western city of Rivne appears to be far from an isolated case.&lt;br&gt;&lt;br&gt;Police say 60 Ukrainian soldiers have died that way this year alone, and a number of the suspects were children at the time.&lt;br&gt;&lt;br&gt;The girl is alleged to have strangled the soldier with a phone-charging cable while on a video call with her Russian handler, who was later identified as a member of Russia&amp;#039;s FSB security service.&lt;br&gt;Throughout the call, police say the man had been instructing her what to do. The girl&amp;#039;s lawyer later revealed the extent to which he had taken control of her, communicating with her for hours every day and making her feel he was the most important part of her life.&lt;br&gt;&lt;br&gt;&amp;quot;She received small presents, he was always in touch, showering her with attention and support. She says he was the closest and most important person in the world for her, and she was ready to do absolutely anything for him,&amp;quot; Yaroslava Orlovska told Ukrainian investigative website Slidstvo Info.&lt;br&gt;&lt;br&gt;In October, a serviceman was reportedly poisoned by a 16-year-old in Kyiv, and in Kharkiv a Colombian national serving with the Ukrainian National Guard was killed by two underage girls.&lt;br&gt;&lt;br&gt;In the Kharkiv case too, a Russian agent is alleged to have overseen the murder via a video call, telling the girls what to do after the soldier&amp;#039;s drink had been spiked and he had fallen unconscious.&lt;p&gt;Original filename: Klara Girls und Panzer.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/news/1797942230542351.jpg&#39;&gt;&lt;img alt=&#39;Klara Girls und Panzer.jpg&#39; src=&#39;http://i.4cdn.org/news/1797942230542351s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-22T12:23:50Z</pubDate>
-    </item>
-    <item>
-      <title>[234] /padt/ - Pokémon Anime Discussion Thread</title>
-      <link>https://boards.4channel.org/vp/thread/59801986/</link>
-      <description>Fireplace Edition&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Livestream link (Fridays @ 9:55 AM UTC):&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://mov3.co/tvtokyo&#39;&gt;https://mov3.co/tvtokyo&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Latest episode:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://nyaa.si/view/2198891&#39;&gt;https://nyaa.si/view/2198891&lt;/a&gt;&lt;br&gt;&lt;br&gt;Next episode:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;TBA (New season/chapter set for October 2027)&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;a href=&#39;https://www.tv-tokyo.co.jp/anime/pocketmonster2023/episodes/&#39;&gt;https://www.tv-tokyo.co.jp/anime/pocketmonster2023/episodes/&lt;/a&gt;&lt;br&gt;&lt;br&gt;Future episodes:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;TBA (New season/chapter set for October 2027)&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Upcoming episodes preview:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://x.com/anipoke_PR/status/2050163320347635825&#39;&gt;https://x.com/anipoke_PR/status/2050163320347635825&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Previous episodes:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/N5fves0y&#39;&gt;https://pastebin.com/N5fves0y&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;OS-JN filler guide:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://docs.google.com/spreadsheets/d/1Nr3LMRBx-tJZtSwAbc4s4YTEgg6MVFnc&#39;&gt;https://docs.google.com/spreadsheets/d/1Nr3LMRBx-tJZtSwAbc4s4YTEgg6MVFnc&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Web series, specials, and audio dramas subs and links:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/gkJSXkbL&#39;&gt;https://pastebin.com/gkJSXkbL&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Movies:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/nHcuH7yN&#39;&gt;https://pastebin.com/nHcuH7yN&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Music, manga, and more:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/gXfZtrrJ&#39;&gt;https://pastebin.com/gXfZtrrJ&lt;/a&gt;&lt;br&gt;&lt;br&gt;Previous: &lt;a href=&#34;/vp/thread/59793290#p59793290&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;59793290&lt;/a&gt;&lt;p&gt;Original filename: Ignore Famon.gif&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797931793551190.gif&#39;&gt;&lt;img alt=&#39;Ignore Famon.gif&#39; src=&#39;http://i.4cdn.org/vp/1797931793551190s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-22T09:29:53Z</pubDate>
-    </item>
-    <item>
-      <title>[ 77] Why does this child have the eyes and face of a mother?</title>
-      <link>https://boards.4channel.org/vp/thread/59801680/</link>
-      <description>Why does this child have the eyes and face of a mother?&lt;p&gt;Original filename: za_ansha_8.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797911747073436.jpg&#39;&gt;&lt;img alt=&#39;za_ansha_8.jpg&#39; src=&#39;http://i.4cdn.org/vp/1797911747073436s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-22T03:55:47Z</pubDate>
     </item>
     <item>
       <title>[ 82] Schumer, Jeffries Plan to Dismantle First Amendment in First 100 Days</title>
@@ -419,13 +426,6 @@
       <pubDate>2026-12-22T02:36:44Z</pubDate>
     </item>
     <item>
-      <title>[ 45] Argentinians explains yourselves pls</title>
-      <link>https://boards.4channel.org/sp/thread/159089745/</link>
-      <description>&lt;p&gt;Original filename: IMG_0576.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/sp/1797903669826245.jpg&#39;&gt;&lt;img alt=&#39;IMG_0576.jpg&#39; src=&#39;http://i.4cdn.org/sp/1797903669826245s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-22T01:41:09Z</pubDate>
-    </item>
-    <item>
       <title>[ 35] NOT EVEN LIL MARCO NOSE GHISLAINE MAXXXWELL TOP SECRETS OF MELANIA t-Rump EPSTEIN FILES</title>
       <link>https://boards.4channel.org/news/thread/1551660/</link>
       <description>Melania Trump fires back at GOP congressman in rare attack&lt;br&gt;&lt;a href=&#39;https://www.nj.com/politics/2026/12/melania-trump-fires-back-at-gop-congressman-in-rare-attack.html&#39;&gt;https://www.nj.com/politics/2026/12/melania-trump-fires-back-at-gop-congressman-in-rare-attack.html&lt;/a&gt;&lt;br&gt;“You have millions of pages at your disposal,” she said. “Quote a single passage that proves your point about me if you actually stand behind your baseless lies.”&lt;br&gt;She continued: “Have the dignity to correct the record and apologize for using me as a pawn in your sophomoric political game.”</description>
@@ -433,18 +433,25 @@
       <pubDate>2026-12-21T21:48:01Z</pubDate>
     </item>
     <item>
-      <title>[ 56] I baked this</title>
+      <title>[ 62] I baked this</title>
       <link>https://boards.4channel.org/ck/thread/22338949/</link>
       <description>Post your baked stuff&lt;p&gt;Original filename: IMG_20261221_162953.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1797881470554748.jpg&#39;&gt;&lt;img alt=&#39;IMG_20261221_162953.jpg&#39; src=&#39;http://i.4cdn.org/ck/1797881470554748s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-21T19:31:10Z</pubDate>
     </item>
     <item>
-      <title>[ 43] Come dox yourself!</title>
-      <link>https://boards.4channel.org/ck/thread/22337662/</link>
-      <description>Tasteatlas thread&lt;br&gt;What are your locale&amp;#039;s contributions to the culinary world? Is it something unique? Or has it become ubiquitous world-wide?&lt;br&gt;Check the map here:&lt;br&gt;&lt;a href=&#39;https://www.tasteatlas.com/map&#39;&gt;https://www.tasteatlas.com/map&lt;/a&gt;&lt;p&gt;Original filename: map_entire2.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1797791421849193.png&#39;&gt;&lt;img alt=&#39;map_entire2.png&#39; src=&#39;http://i.4cdn.org/ck/1797791421849193s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[186] Desktop thread</title>
+      <link>https://boards.4channel.org/g/thread/110667050/</link>
+      <description>Desktop thread&lt;p&gt;Original filename: Desktop1.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/g/1797878680612390.png&#39;&gt;&lt;img alt=&#39;Desktop1.png&#39; src=&#39;http://i.4cdn.org/g/1797878680612390s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-20T18:30:21Z</pubDate>
+      <pubDate>2026-12-21T18:44:40Z</pubDate>
+    </item>
+    <item>
+      <title>[161] /ss/ - Serena Sunday: Christmas Edition</title>
+      <link>https://boards.4channel.org/vp/thread/59798858/</link>
+      <description>It&amp;#039;s the best day of the week!&lt;br&gt;&lt;br&gt;Post all of your Serenas and Y-chans here!&lt;br&gt;&lt;br&gt;Previous thread: &lt;a href=&#34;/vp/thread/59786182#p59786182&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;59786182&lt;/a&gt;&lt;p&gt;Original filename: __pikachu_serena_fennekin_dedenne_chespin_and_2_more_pokemon_and_1_more_drawn_by_pokemoa__4f5750c2959207b8a0d54e1d9c83c506.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797781071680086.png&#39;&gt;&lt;img alt=&#39;__pikachu_serena_fennekin_dedenne_chespin_and_2_more_pokemon_and_1_more_drawn_by_pokemoa__4f5750c2959207b8a0d54e1d9c83c506.png&#39; src=&#39;http://i.4cdn.org/vp/1797781071680086s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-20T15:37:51Z</pubDate>
     </item>
     <item>
       <title>[ 40] Vance booed by your own white supremacists</title>
@@ -454,95 +461,109 @@
       <pubDate>2026-12-20T13:37:05Z</pubDate>
     </item>
     <item>
-      <title>[136] /bread/</title>
-      <link>https://boards.4channel.org/ck/thread/22335441/</link>
-      <description>No bread thread?&lt;br&gt;I’ve been making fresh bread at home for about 3 years now, mostly boules with a 4:1 white to wheat flour ratio and rotating seasonings. I also make enriched bread, bagels, and tried rolls one time. I do it for flavor and health not cost, but it does save me about $4 a week on average to not have to buy bread, just yeast and flour. &lt;br&gt;Anyone else bakerpilled? Do you use sourdough or ale yeast? Trying to figure out my next moves&lt;p&gt;Original filename: IMG_9446.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1797637652422032.jpg&#39;&gt;&lt;img alt=&#39;IMG_9446.jpg&#39; src=&#39;http://i.4cdn.org/ck/1797637652422032s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[190] Latin American comics and animation (&amp;#039;Recalentado&amp;#039; Ed.)</title>
+      <link>https://boards.4channel.org/co/thread/156659013/</link>
+      <description>From last thread: &amp;quot;El ultimo mes del año llego y con el un nuevo hilo, que tengan muy buenas fiestas todos.&amp;quot;&lt;br&gt;&lt;br&gt;A Disclaimer: &lt;br&gt;&lt;s&gt; I&amp;#039;m not the original anon who each month starts regulary these threads; but I&amp;#039;m daring to, so to speak, be a little selfish to create this one that should continues with the previous that closed soon (If you&amp;#039;re all agree with this procedure).&lt;/s&gt;&lt;br&gt;&lt;br&gt;&lt;s&gt;I understand that the enthusiasm varies and isn&amp;#039;t the same by some matters, and specially with holidays&amp;#039; apointments or plans that lead us to be busy; but also I think that I wouldn&amp;#039;t be at all &amp;#039;ok&amp;#039; with the uncertainty about whether they would open one last festivity thread of the year or not, specially that &amp;#039;Nochebuena&amp;#039; is almost close to the corner...Least try to keep it for a little longer, until to reach Christmas day if this is being possible... least I believe it. &lt;/s&gt;&lt;br&gt;&lt;br&gt;Previous thread: &lt;a href=&#34;/co/thread/156579344#p156579344&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;156579344&lt;/a&gt;&lt;p&gt;Original filename: 1797109272755544.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1797757517670667.jpg&#39;&gt;&lt;img alt=&#39;1797109272755544.jpg&#39; src=&#39;http://i.4cdn.org/co/1797757517670667s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-18T23:47:32Z</pubDate>
+      <pubDate>2026-12-20T09:05:17Z</pubDate>
     </item>
     <item>
-      <title>[ 75] Have you ever went into a restaurant that always seems empty? How was it? I thi</title>
-      <link>https://boards.4channel.org/ck/thread/22334050/</link>
-      <description>Have you ever went into a restaurant that always seems empty? How was it? I think I went into one that was actually a mob front today.&lt;p&gt;Original filename: empty.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1797563452388640.png&#39;&gt;&lt;img alt=&#39;empty.png&#39; src=&#39;http://i.4cdn.org/ck/1797563452388640s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 32] Anywhere a NEET can go start a new life PLEASE HELP ME !</title>
+      <link>https://boards.4channel.org/trv/thread/2927704/</link>
+      <description>Raised 2 kids thought were mine, found out beat my wife almost to death and went on a drunken chase crashed, got 6 years in prison here in UK. &lt;br&gt;&lt;br&gt;I&amp;#039;m not 36 unemployable due to extensive criminal record, on PIP so I get about 1k a month to live off stuck in my dad&amp;#039;s basement zero prospects at all. I hate my life no friends I was told by the government because I&amp;#039;m unemployable and unstable they&amp;#039;ll just let me get PIP and UC for life basically I&amp;#039;m guaranteed 1k per month forever. &lt;br&gt;&lt;br&gt;Technically they stop it if you go abroad but they&amp;#039;ve got no way of knowing I&amp;#039;m abroad as I don&amp;#039;t have yearly PIP reviews. &lt;br&gt;&lt;br&gt;I won&amp;#039;t be eligible to go anywhere legally except going as a tourist and overstaying forever. Perhaps regularising my status years in the future if I get married etc. &lt;br&gt;&lt;br&gt;Please bros no fucking bullshit give me dome solid advice. I can&amp;#039;t stay here in UK too many awful feelings.&lt;p&gt;Original filename: images (1).jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1797752275901043.jpg&#39;&gt;&lt;img alt=&#39;images (1).jpg&#39; src=&#39;http://i.4cdn.org/trv/1797752275901043s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-18T03:10:52Z</pubDate>
+      <pubDate>2026-12-20T07:37:55Z</pubDate>
     </item>
     <item>
-      <title>[265] /xsg/ XRP Schizo General #2571</title>
-      <link>https://boards.4channel.org/biz/thread/63080893/</link>
-      <description>Previous: &lt;a href=&#34;/biz/thread/63017187#p63017187&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;63017187&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Buy XRP on:&lt;/span&gt;&lt;br&gt;Coinbase, Binance, Bitrue, Uphold, Robinhood, Kraken, Kucoin, etc&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Why hold XRP?&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/5urrOWO0KDI&#39;&gt;https://youtu.be/5urrOWO0KDI&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Newfag Tutorial:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://youtu.be/23Yn5GdYpJc&#39;&gt;https://youtu.be/23Yn5GdYpJc&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;XRPL Guide:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://xrpl.guide&#39;&gt;https://xrpl.guide&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;XRPL Explorer:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://bithomp.com&#39;&gt;https://bithomp.com&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;XRPL Richlist:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://rich-list.info&#39;&gt;https://rich-list.info&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Latest News:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.tradingview.com/symbols/XRPUSD/news/?exchange=CRYPTO&#39;&gt;https://www.tradingview.com/symbols/XRPUSD/news/?exchange=CRYPTO&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;X:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://x.com/JoelKatz&#39;&gt;https://x.com/JoelKatz&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://x.com/bgarlinghouse&#39;&gt;https://x.com/bgarlinghouse&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://x.com/Ripple&#39;&gt;https://x.com/Ripple&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://x.com/RippleXDev&#39;&gt;https://x.com/RippleXDev&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://x.com/WietseWind&#39;&gt;https://x.com/WietseWind&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;The Myth of Market Cap:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;http://galgitron.net/Post/The-Myth-of-Market-Cap---Version-2&#39;&gt;http://galgitron.net/Post/The-Myth-of-Market-Cap---Version-2&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;XRP FUD BINGO:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://fudbingo.com&#39;&gt;https://fudbingo.com&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;ANTI-FUD:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/ZESsmqB8&#39;&gt;https://pastebin.com/ZESsmqB8&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Lore:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/Z39w20qf&#39;&gt;https://pastebin.com/Z39w20qf&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://X.com/bearableguy123&#39;&gt;https://X.com/bearableguy123&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://x.com/FoJAk3&#39;&gt;https://x.com/FoJAk3&lt;/a&gt; [Mr. Pool archives]&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Schizo Ramblings:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/YHwQrGDW&#39;&gt;https://pastebin.com/YHwQrGDW&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Past /XSG/ Threads:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/pZdQbREq&#39;&gt;https://pastebin.com/pZdQbREq&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;What wallet do I use?&lt;/span&gt;&lt;br&gt;Hot storage - Xaman, Gem Wallet, Crossmark or Bifrost&lt;br&gt;Cold storage - Paper/Metal or Trezor/D’CENT&lt;p&gt;Original filename: path_of_xrp.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/biz/1797549056176281.png&#39;&gt;&lt;img alt=&#39;path_of_xrp.png&#39; src=&#39;http://i.4cdn.org/biz/1797549056176281s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[ 39] Misty&amp;#039;s tits are Canon</title>
+      <link>https://boards.4channel.org/vp/thread/59797704/</link>
+      <description>Scott &amp;amp; Serenafags are btfo. &lt;br&gt;After all that flat chest joke about Misty, she is finally confirmed to be canonically stacked &amp;amp; wasn&amp;#039;t buffed by Masters. In fact she is confirmed to develop largest chest among Ash&amp;#039;s companion. &lt;br&gt;&lt;br&gt;Amourshippers better hope Serena is 14 year old &amp;amp; has enough time to catch up to 15 year old Misty.&lt;p&gt;Original filename: ara ara.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797718306851815.jpg&#39;&gt;&lt;img alt=&#39;ara ara.jpg&#39; src=&#39;http://i.4cdn.org/vp/1797718306851815s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-17T23:10:56Z</pubDate>
+      <pubDate>2026-12-19T22:11:46Z</pubDate>
     </item>
     <item>
-      <title>[150] Fakemon thread:</title>
-      <link>https://boards.4channel.org/vp/thread/59792056/</link>
-      <description>&lt;p&gt;Original filename: 1795206616379514.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797459401228033.jpg&#39;&gt;&lt;img alt=&#39;1795206616379514.jpg&#39; src=&#39;http://i.4cdn.org/vp/1797459401228033s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[116] What is the most boring, empty, not-worth-traveling-to country on the planet?</title>
+      <link>https://boards.4channel.org/trv/thread/2927611/</link>
+      <description>What is the most boring, empty, not-worth-traveling-to country on the planet?&lt;p&gt;Original filename: 0375455e-a4a0-4f02.gif&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1797696084914596.gif&#39;&gt;&lt;img alt=&#39;0375455e-a4a0-4f02.gif&#39; src=&#39;http://i.4cdn.org/trv/1797696084914596s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-16T22:16:41Z</pubDate>
+      <pubDate>2026-12-19T16:01:24Z</pubDate>
     </item>
     <item>
-      <title>[265] /pgg/ - Pokémon GO General</title>
-      <link>https://boards.4channel.org/vp/thread/59790844/</link>
-      <description>Gap Week: No More Research Themes Edition&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;December Info&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pokemongohub.net/post/event/pokemon-go-december-2026-events/&#39;&gt;https://pokemongohub.net/post/event/pokemon-go-december-2026-events/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;January Info&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pokemongohub.net/post/event/pokemon-go-january-2027-events/&#39;&gt;https://pokemongohub.net/post/event/pokemon-go-january-2027-events/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Pokémon GO Event Info&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pokemongolive.com/news/&#39;&gt;https://pokemongolive.com/news/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pokemongo.com/en/seasons/daydream-destinations&#39;&gt;https://pokemongo.com/en/seasons/daydream-destinations&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://leekduck.com/events/&#39;&gt;https://leekduck.com/events/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Frequently Asked Questions&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/RH4iXSX6&#39;&gt;https://pastebin.com/RH4iXSX6&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Submit and Review Pokéstop Nominations (level 35+)&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://wayfarer.nianticlabs.com/&#39;&gt;https://wayfarer.nianticlabs.com/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Databases&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pokemongohub.net/&#39;&gt;https://pokemongohub.net/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pokeminers.com/&#39;&gt;https://pokeminers.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://mgrann03.github.io/dialgadex/?strongest&amp;amp;t=Any&#39;&gt;https://mgrann03.github.io/dialgadex/?strongest&amp;amp;t=Any&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pokebase.app/pokemon-go/dps-calc&#39;&gt;https://pokebase.app/pokemon-go/dps-calc&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.dittobase.com/pokemon-go/&#39;&gt;https://www.dittobase.com/pokemon-go/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Silph Road Info&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml&#39;&gt;https://docs.google.com/spreadsheets/d/e/2PACX-1vQk4n_p-dDpBNQyZfMPLsxMbBy68w8JepV7hKdT1T1hXS8TYM7-BmTeC3WGZXm3Q1PVZYlGXybRl99b/pubhtml&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;PvP IV Checkers &amp;amp; Battle Simulators&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pvpoke.com/&#39;&gt;https://pvpoke.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pvpivs.com/&#39;&gt;https://pvpivs.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.pokebattler.com/&#39;&gt;https://www.pokebattler.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pokechespin.net/dynamax?num_members=4&amp;amp;attacker_stats11=50%2C15%2C15%2C15&#39;&gt;https://pokechespin.net/dynamax?num_members=4&amp;amp;attacker_stats11=50%2C15%2C15%2C15&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pokemongolive.com/leaderboard/&#39;&gt;https://pokemongolive.com/leaderboard/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Estimated Shiny Rates&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://shinyrates.com/&#39;&gt;https://shinyrates.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://9db.jp/pokemongo/data/9510&#39;&gt;https://9db.jp/pokemongo/data/9510&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Submit Your Friend Code Here&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://docs.google.com/forms/d/1BsieU83W9TIswwo1eZANKb5NTRkjrHhJm2Wtl6phey0/&#39;&gt;https://docs.google.com/forms/d/1BsieU83W9TIswwo1eZANKb5NTRkjrHhJm2Wtl6phey0/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Find Friends Here&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://docs.google.com/spreadsheets/d/1ad6vkVqjSLHcTOp1ES0-OB-WUuGsS1ogLlDabccxB1k/&#39;&gt;https://docs.google.com/spreadsheets/d/1ad6vkVqjSLHcTOp1ES0-OB-WUuGsS1ogLlDabccxB1k/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Spoofing Tools&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.pgsharp.com/&#39;&gt;https://www.pgsharp.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://ipogo.app/&#39;&gt;https://ipogo.app/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.bluestacks.com/apps/adventure/pokemon-go-on-pc.html&#39;&gt;https://www.bluestacks.com/apps/adventure/pokemon-go-on-pc.html&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://www.mumuglobal.com/m/news/official/20210512/30606_947377.html&#39;&gt;https://www.mumuglobal.com/m/news/official/20210512/30606_947377.html&lt;/a&gt;&lt;br&gt;&lt;br&gt;Previous Thread:&lt;a href=&#34;/vp/thread/59775169#p59775169&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;59775169&lt;/a&gt;&lt;p&gt;Original filename: imJustGladTheRainbowPokemonWasntAssociatedWithSomethingElse.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797394894016272.png&#39;&gt;&lt;img alt=&#39;imJustGladTheRainbowPokemonWasntAssociatedWithSomethingElse.png&#39; src=&#39;http://i.4cdn.org/vp/1797394894016272s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[289] webm thread</title>
+      <link>https://boards.4channel.org/ck/thread/22335849/</link>
+      <description>&lt;p&gt;Original filename: nacho-casserole.webm&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1797662685675585.webm&#39;&gt;&lt;img alt=&#39;nacho-casserole.webm&#39; src=&#39;http://i.4cdn.org/ck/1797662685675585s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-16T04:21:34Z</pubDate>
+      <pubDate>2026-12-19T06:44:45Z</pubDate>
     </item>
     <item>
-      <title>[ 71] Peru photo general: Tu madre edition</title>
+      <title>[ 45] Pokegirl Pantsu Thread</title>
+      <link>https://boards.4channel.org/vp/thread/59793910/</link>
+      <description>A thread for pokegirl panties&lt;p&gt;Original filename: 1770619378794.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797536301079310.jpg&#39;&gt;&lt;img alt=&#39;1770619378794.jpg&#39; src=&#39;http://i.4cdn.org/vp/1797536301079310s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-17T19:38:21Z</pubDate>
+    </item>
+    <item>
+      <title>[132] /thg/ Thailand general</title>
+      <link>https://boards.4channel.org/trv/thread/2927233/</link>
+      <description>Discuss anything Thailand related. ANYTHING. &lt;br&gt;Did you know there are other places in thailand besides pattaya and bangkok?&lt;p&gt;Original filename: images (2).jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1797489609416499.jpg&#39;&gt;&lt;img alt=&#39;images (2).jpg&#39; src=&#39;http://i.4cdn.org/trv/1797489609416499s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-17T06:40:09Z</pubDate>
+    </item>
+    <item>
+      <title>[179] /vp/ plays - Jolly edition</title>
+      <link>https://boards.4channel.org/vp/thread/59791381/</link>
+      <description>LAST TIME:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;On the twelfth day of Christmas, my true love gave to me&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Twelve posting IPs &lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Eleven wrong tripcode glyphs&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Ten pages bumped from&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Nine MS paint fakemons&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Eight turtle doves&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Seven filler recap lines&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Thrembo specs weedles&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Six jihad birds&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;FIVE MISSED QUADS&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Four dogs dragon dancing&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Three missing namefags&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Two bad Jan takes&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;And a rentry outdated by weeks&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;How do I join?&lt;/span&gt;&lt;br&gt;Just make a name and/or tripcode and play something and try not to be annoying. Or just make peanut gallery comments for shits and giggles.&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Archive&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://bulbapedia.bulbagarden.net/wiki/Weedle_(Pok%C3%A9mon)&#39;&gt;https://bulbapedia.bulbagarden.net/wiki/Weedle_(Pok%C3%A9mon)&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Previous&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://www.smogon.com/dex/sv/pokemon/weedle/&#39;&gt;https://www.smogon.com/dex/sv/pokemon/weedle/&lt;/a&gt;&lt;p&gt;Original filename: jolly sandslash.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1797425057283108.png&#39;&gt;&lt;img alt=&#39;jolly sandslash.png&#39; src=&#39;http://i.4cdn.org/vp/1797425057283108s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Musk</author>
+      <pubDate>2026-12-16T12:44:17Z</pubDate>
+    </item>
+    <item>
+      <title>[232] burned off the montebello</title>
+      <link>https://boards.4channel.org/ck/thread/22331127/</link>
+      <description>burned off the montebello&lt;p&gt;Original filename: Screenshot 2026-12-15 at 8.09.05 PM.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1797392633425787.png&#39;&gt;&lt;img alt=&#39;Screenshot 2026-12-15 at 8.09.05 PM.png&#39; src=&#39;http://i.4cdn.org/ck/1797392633425787s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-12-16T03:43:53Z</pubDate>
+    </item>
+    <item>
+      <title>[ 72] Peru photo general: Tu madre edition</title>
       <link>https://boards.4channel.org/trv/thread/2927072/</link>
       <description>Last thread picturemaxxed: &lt;a href=&#34;/trv/thread/2923768#p2923768&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;2923768&lt;/a&gt;&lt;p&gt;Original filename: IMG_20261215_121137225~2.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1797376092366617.jpg&#39;&gt;&lt;img alt=&#39;IMG_20261215_121137225~2.jpg&#39; src=&#39;http://i.4cdn.org/trv/1797376092366617s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-15T23:08:12Z</pubDate>
     </item>
     <item>
-      <title>[138] /BBBYQ/</title>
-      <link>https://boards.4channel.org/biz/thread/63061973/</link>
-      <description>&lt;a href=&#39;https://www.reddit.com/r/GME/comments/1yhu99l/oh_hes_cookin_now/&#39;&gt;https://www.reddit.com/r/GME/comments/1yhu99l/oh_hes_cookin_now/&lt;/a&gt;&lt;br&gt;&lt;br&gt;someone on reddit said he&amp;#039;s gonna get luigi&amp;#039;d&lt;p&gt;Original filename: oh-hes-cookin-now-v0-s9b2et2rws6i1.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/biz/1797138648068691.jpg&#39;&gt;&lt;img alt=&#39;oh-hes-cookin-now-v0-s9b2et2rws6i1.jpg&#39; src=&#39;http://i.4cdn.org/biz/1797138648068691s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-13T05:10:48Z</pubDate>
-    </item>
-    <item>
-      <title>[270] /jpg/ Japan General</title>
+      <title>[275] /jpg/ Japan General</title>
       <link>https://boards.4channel.org/trv/thread/2926673/</link>
       <description>Torii gate in the sky edition&lt;br&gt;&lt;br&gt;ー How do I travel by public transportation? ー&lt;br&gt;Use Google Maps within cities, install the Jorudan or Navitime app for intercity travel&lt;br&gt;&lt;br&gt;ー What should I see in &amp;lt;place&amp;gt;? ー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.wikivoyage.org/&#39;&gt;https://www.wikivoyage.org/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.japan-guide.com/&#39;&gt;https://www.japan-guide.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.jnto.go.jp/&#39;&gt;https://www.jnto.go.jp/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;Solid general guides - sights, sample itineraries, pre-travel considerations, etc&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.google.com/maps/d/edit?mid=1fmfaySQHmojbRGKWCwRecq6Ln1Bb2Xdh&amp;amp;ll=35.67928012473078%2C139.68638283648374&amp;amp;z=12&#39;&gt;https://www.google.com/maps/d/edit?mid=1fmfaySQHmojbRGKWCwRecq6Ln1Bb2Xdh&amp;amp;ll=35.67928012473078%2C139.68638283648374&amp;amp;z=12&lt;/a&gt;&lt;/span&gt;&lt;br&gt;*You should check on google if a place is still in business before you plan to visit it*&lt;br&gt;&lt;br&gt;ーHands Free Travel Serviceー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.global-yamato.com/en/hands-free-travel/&#39;&gt;https://www.global-yamato.com/en/hands-free-travel/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.sagawa-exp.co.jp/hands-freetravel/english/&#39;&gt;https://www.sagawa-exp.co.jp/hands-freetravel/english/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーTattoo friendly onsensー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://en.tattoo-go.in/&#39;&gt;https://en.tattoo-go.in/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://tattoo-ja.com/en&#39;&gt;https://tattoo-ja.com/en&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーPrivate hourly-rate onsen infoー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://yuasobi.com/&#39;&gt;https://yuasobi.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーHow to use coin-operated washing machines in hotels and townsー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.youtube.com/watch?v=i5jHojFs1IE&#39;&gt;https://www.youtube.com/watch?v=i5jHojFs1IE&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.youtube.com/watch?v=EEc57aNzE7c&#39;&gt;https://www.youtube.com/watch?v=EEc57aNzE7c&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーTokyo event informationー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://tokyofesta.com/&#39;&gt;https://tokyofesta.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;ーJapan tourism information databaseー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.japan47go.travel/en&#39;&gt;https://www.japan47go.travel/en&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーLast-minute departure package tour informationー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.club-t.com/en/sp/special/japan/magiwa/&#39;&gt;https://www.club-t.com/en/sp/special/japan/magiwa/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーTravel insuranceー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.jnto.go.jp/emergency/eng/do_travel_insurance05.html&#39;&gt;https://www.jnto.go.jp/emergency/eng/do_travel_insurance05.html&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーJR Passー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://japantravel.navitime.com/en/area/jp/route/&#39;&gt;https://japantravel.navitime.com/en/area/jp/route/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://world.jorudan.co.jp/mln/en/&#39;&gt;https://world.jorudan.co.jp/mln/en/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーRegional Rail Passesー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.japan-guide.com/e/e2357.html&#39;&gt;https://www.japan-guide.com/e/e2357.html&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーIC Cardsー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://travel.rakuten.com/contents/usa/en-us/guide/suica-card/&#39;&gt;https://travel.rakuten.com/contents/usa/en-us/guide/suica-card/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://en.japantravel.com/guide/guide-to-pasmo-cards/70396&#39;&gt;https://en.japantravel.com/guide/guide-to-pasmo-cards/70396&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;ーRental Vehiclesー&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.japan-guide.com/e/e2024.html&#39;&gt;https://www.japan-guide.com/e/e2024.html&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.japan-guide.com/e/e2210.html&#39;&gt;https://www.japan-guide.com/e/e2210.html&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.madornomad.com/japan-motorcycle-rental-and-tour-companies/&#39;&gt;https://www.madornomad.com/japan-motorcycle-rental-and-tour-companies/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Previous thread: &lt;span class=&#34;deadlink&#34;&gt;&amp;gt;&amp;gt;2922810&lt;/span&gt;&lt;p&gt;Original filename: takaya-jinja.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1797134937059656.jpg&#39;&gt;&lt;img alt=&#39;takaya-jinja.jpg&#39; src=&#39;http://i.4cdn.org/trv/1797134937059656s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-13T04:08:57Z</pubDate>
     </item>
     <item>
-      <title>[500] Princess Bubblebutt</title>
-      <link>https://boards.4channel.org/co/thread/156558246/</link>
-      <description>Princess Bubblebutt&lt;p&gt;Original filename: 1795957289109242.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/co/1796933237092589.jpg&#39;&gt;&lt;img alt=&#39;1795957289109242.jpg&#39; src=&#39;http://i.4cdn.org/co/1796933237092589s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[140] /tog/ - Trainer OCs General</title>
+      <link>https://boards.4channel.org/vp/thread/59774272/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;Christmas edition&lt;/span&gt;&lt;br&gt;&lt;br&gt;Discuss Trainer OCs and further your designs/writing behind them through discussion with others. Be cool, be cringy, be creative, be whatever, just don’t be an idiot. Trolls, spammers, gooners, pet rocks, and ERPers are not welcome.&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Thread Question:&lt;/span&gt;&lt;br&gt;Have you thought about what would be the most meaningful gift your OC could receive?&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Drawing Task:&lt;/span&gt;&lt;br&gt;Draw your OCs enjoying the Christmas spirit&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Writing Task:&lt;/span&gt;&lt;br&gt;Write your own version of how your OC could encounter the ghosts of the past, present and future&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;/tog/ artwork:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://mega.nz/folder/7MZhhRzA#d__DtSaqxctoawZZL3hxWw&#39;&gt;https://mega.nz/folder/7MZhhRzA#d__DtSaqxctoawZZL3hxWw&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;/tog/ writing:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.co/TOGFanfictionLibrary&#39;&gt;https://rentry.co/TOGFanfictionLibrary&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;/tog/ resources:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.co/TOGCharacterResources&#39;&gt;https://rentry.co/TOGCharacterResources&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;/tog/ OP:&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.co/TOGThreadTemplate&#39;&gt;https://rentry.co/TOGThreadTemplate&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Previous thread: &lt;span class=&#34;deadlink&#34;&gt;&amp;gt;&amp;gt;59694508&lt;/span&gt;&lt;/span&gt;&lt;p&gt;Original filename: Christmas.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1796683675122930.png&#39;&gt;&lt;img alt=&#39;Christmas.png&#39; src=&#39;http://i.4cdn.org/vp/1796683675122930s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-10T20:07:17Z</pubDate>
+      <pubDate>2026-12-07T22:47:55Z</pubDate>
     </item>
     <item>
-      <title>[ 60] Tapu</title>
-      <link>https://boards.4channel.org/vp/thread/59778097/</link>
-      <description>Lele&lt;p&gt;Original filename: HZEQ8xAbkAATae5.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1796828273252000.jpg&#39;&gt;&lt;img alt=&#39;HZEQ8xAbkAATae5.jpg&#39; src=&#39;http://i.4cdn.org/vp/1796828273252000s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-12-09T14:57:53Z</pubDate>
-    </item>
-    <item>
-      <title>[227] /rcg/ | /tpg/ - Roller Coaster General | Theme Park General</title>
+      <title>[230] /rcg/ | /tpg/ - Roller Coaster General | Theme Park General</title>
       <link>https://boards.4channel.org/trv/thread/2925830/</link>
       <description>Jurassic Park Refurb Edition &lt;br&gt;(E-Celebs not welcome)&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Last Thread: &lt;span class=&#34;deadlink&#34;&gt;&amp;gt;&amp;gt;2922542&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;What is this thread? Why are there two generals?&lt;/span&gt;&lt;br&gt;/rcg/ was initially created as a way for the roller coaster enthusiasts on here to discuss all things roller coasters and theme parks. While roller coasters are the main focus of these threads (and the title of the general) there is also discussion on other theme parks, their rides, as well as the parks themselves and trip planning too. That&amp;#039;s where /tpg/ comes in.&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Can I talk about Disney/Universal parks in this thread?&lt;/span&gt;&lt;br&gt;Absolutely! Disney/Universal discussion of all sorts including rides/resorts/dining/trip planning is OK.&lt;br&gt;&lt;br&gt;General Rules:&lt;br&gt;1. Talk about Theme Parks and/or Rollercoasters.&lt;br&gt;2. There is no second rule.&lt;br&gt;&lt;br&gt;Park Crowd Tracker:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://queue-times.com/en-US/parks&#39;&gt;https://queue-times.com/en-US/parks&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Current and historical wait times tracker:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.thrill-data.com/&#39;&gt;https://www.thrill-data.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Roller Coaster Database:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://rcdb.com/&#39;&gt;https://rcdb.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Amusement Park News Sites:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.themeparkinsider.com/&#39;&gt;https://www.themeparkinsider.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.screamscape.com/&#39;&gt;https://www.screamscape.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.coaster101.com/&#39;&gt;https://www.coaster101.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Disney Park News:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.wdwnt.com/&#39;&gt;https://www.wdwnt.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.wdwmagic.com/&#39;&gt;https://www.wdwmagic.com/&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.allears.net&#39;&gt;https://www.allears.net&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.mousesteps.com&#39;&gt;https://www.mousesteps.com&lt;/a&gt;&lt;/span&gt;&lt;br&gt;&lt;br&gt;Universal Park News:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;&lt;a href=&#39;https://www.insideuniversal.net&#39;&gt;https://www.insideuniversal.net&lt;/a&gt;&lt;/span&gt;&lt;p&gt;Original filename: Jurassic-Park-Ride.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1796659746681062.jpg&#39;&gt;&lt;img alt=&#39;Jurassic-Park-Ride.jpg&#39; src=&#39;http://i.4cdn.org/trv/1796659746681062s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-07T16:09:06Z</pubDate>
     </item>
     <item>
-      <title>[297] Fishing &amp;amp; Tackle Thread</title>
+      <title>[299] Fishing &amp;amp; Tackle Thread</title>
       <link>https://boards.4channel.org/out/thread/2886267/</link>
       <description>#546- “teamwork” Edition&lt;br&gt;&lt;br&gt;Previous Thread:&lt;br&gt;&lt;a href=&#34;/out/thread/2884376#p2884376&#34; rel=&#34;nofollow ugc&#34; class=&#34;quotelink&#34;&gt;&amp;gt;&amp;gt;2884376&lt;/a&gt; &lt;br&gt;&lt;br&gt;janny pls…&lt;br&gt;&lt;br&gt;Thinking about picking up a new hobby? Want to get a memecaster? Haven&amp;#039;t mastered the Palomar knot? Click here!&lt;br&gt;&lt;a href=&#39;http://www.pastebin.com/u/fishingandtackle&#39;&gt;http://www.pastebin.com/u/fishingandtackle&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://imgur.com/a/1Xw3N&#39;&gt;https://imgur.com/a/1Xw3N&lt;/a&gt;&lt;br&gt;&lt;br&gt;New Bong Fishin Guide&lt;br&gt;&lt;a href=&#39;https://pastebin.com/sDB5SQTq&#39;&gt;https://pastebin.com/sDB5SQTq&lt;/a&gt;&lt;br&gt;&lt;br&gt;Talk about fishin&lt;p&gt;Original filename: ftt546 teamwork edition.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/out/1796523312743471.jpg&#39;&gt;&lt;img alt=&#39;ftt546 teamwork edition.jpg&#39; src=&#39;http://i.4cdn.org/out/1796523312743471s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-12-06T02:15:12Z</pubDate>
     </item>
     <item>
-      <title>[268] /tea/ - Haiwan Gaiwan edition</title>
-      <link>https://boards.4channel.org/ck/thread/22317028/</link>
-      <description>This is the thread for discussing teas, tisanes, and other herbal infusions.&lt;br&gt;&lt;br&gt;Info on types of teas, where to buy, and how to brew: &lt;a href=&#39;https://rentry.org/tea-pastebin&#39;&gt;https://rentry.org/tea-pastebin&lt;/a&gt;&lt;br&gt;&lt;br&gt;Previous thread: &lt;span class=&#34;deadlink&#34;&gt;&amp;gt;&amp;gt;22296495&lt;/span&gt;&lt;p&gt;Original filename: haiwan gaiwan.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/ck/1796496264768559.png&#39;&gt;&lt;img alt=&#39;haiwan gaiwan.png&#39; src=&#39;http://i.4cdn.org/ck/1796496264768559s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[224] /Kiki/ - Kieran General #104</title>
+      <link>https://boards.4channel.org/vp/thread/59750845/</link>
+      <description>Yuor angle and yuor devil edition&lt;br&gt;Previous thread: &lt;span class=&#34;deadlink&#34;&gt;&amp;gt;&amp;gt;59675698&lt;/span&gt;&lt;p&gt;Original filename: 152582221_p3.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1795872838936172.jpg&#39;&gt;&lt;img alt=&#39;152582221_p3.jpg&#39; src=&#39;http://i.4cdn.org/vp/1795872838936172s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-12-05T18:44:24Z</pubDate>
+      <pubDate>2026-11-28T13:33:58Z</pubDate>
     </item>
     <item>
       <title>[ 70] /gfg/ Gearfag General</title>
@@ -559,42 +580,28 @@
       <pubDate>2026-11-20T22:29:19Z</pubDate>
     </item>
     <item>
-      <title>[ 46] Statistically, women travel much more than men, and initiate most travel in str</title>
-      <link>https://boards.4channel.org/trv/thread/2922791/</link>
-      <description>Statistically, women travel much more than men, and initiate most travel in straight relationships:&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;women dominate the leisure travel market, making up 64% of global travelers, 82% of all travel decisions, and up to 75% of nature, adventure, and cultural tour groups.&lt;/span&gt;&lt;br&gt; Why do you think that is? Why do women care about travel so much more than men? &lt;br&gt;Source: &lt;a href=&#39;https://www.nationalgeographic.com/travel/article/how-women-only-tours-are-reshaping-the-way-we-travel&#39;&gt;https://www.nationalgeographic.com/travel/article/how-women-only-tours-are-reshaping-the-way-we-travel&lt;/a&gt;&lt;p&gt;Original filename: file.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1794896438029241.png&#39;&gt;&lt;img alt=&#39;file.png&#39; src=&#39;http://i.4cdn.org/trv/1794896438029241s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-11-17T06:20:38Z</pubDate>
-    </item>
-    <item>
-      <title>[277] /pokespe/ - Pokémon Adventures</title>
-      <link>https://boards.4channel.org/vp/thread/59723849/</link>
-      <description>A manga series that adapts the mainline Pokémon games.&lt;br&gt;&lt;br&gt;this general thread is also manga adaptations&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Current chapter, Scarlet and Violet&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://mangadex.org/title/fb74e93d-e947-4774-83e7-d972b85d3d11/pokemon-special-scarlet-violet&#39;&gt;https://mangadex.org/title/fb74e93d-e947-4774-83e7-d972b85d3d11/pokemon-special-scarlet-violet&lt;/a&gt;&lt;br&gt;&lt;br&gt;Also, who&amp;#039;s the:&lt;br&gt;Best MC&lt;br&gt;Best girl&lt;br&gt;Best ship&lt;br&gt;Best team&lt;br&gt;Best side character ships&lt;br&gt;Best villain team&lt;br&gt;Best arc&lt;br&gt;best panel&lt;br&gt;&lt;br&gt;Which Pokespe girl would you marry?&lt;br&gt;&lt;br&gt;Chapter 36 was released&lt;br&gt;&lt;a href=&#39;https://mangadex.org/chapter/32245efd-7a9f-44c5-a0e5-1f7c356bb17e&#39;&gt;https://mangadex.org/chapter/32245efd-7a9f-44c5-a0e5-1f7c356bb17e&lt;/a&gt;&lt;br&gt;&lt;br&gt;Previous Thread: &lt;span class=&#34;deadlink&#34;&gt;&amp;gt;&amp;gt;59650307&lt;/span&gt;&lt;p&gt;Original filename: Evil Women.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1794703580103923.jpg&#39;&gt;&lt;img alt=&#39;Evil Women.jpg&#39; src=&#39;http://i.4cdn.org/vp/1794703580103923s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-11-15T00:46:20Z</pubDate>
-    </item>
-    <item>
-      <title>[ 39] Is hitchhiking still a thing in the USA</title>
-      <link>https://boards.4channel.org/trv/thread/2922231/</link>
-      <description>Hi friends, I dream of traveling America (what millenials call “backpacking”). Im envisioning doing hitchhiking, but people tell me that it’s dangerous and I’ll only get murdered and/or worse. Is that true?&lt;p&gt;Original filename: IMG_2084.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1794590280652425.png&#39;&gt;&lt;img alt=&#39;IMG_2084.png&#39; src=&#39;http://i.4cdn.org/trv/1794590280652425s.jpg&#39;/&gt;&lt;/a&gt;</description>
-      <author>Anonymous</author>
-      <pubDate>2026-11-13T17:18:00Z</pubDate>
-    </item>
-    <item>
-      <title>[ 75] Traveling most of Europe feels like this by now. I&#39;m not even a /pol/yp, but th</title>
+      <title>[ 78] Traveling most of Europe feels like this by now. I&#39;m not even a /pol/yp, but th</title>
       <link>https://boards.4channel.org/trv/thread/2919782/</link>
       <description>Traveling most of Europe feels like this by now. I&amp;#039;m not even a /pol/yp, but there&amp;#039;s really no point in visiting places like Paris, London or Barcelona anymore.&lt;p&gt;Original filename: b57659465a07a8123c91a04c55aa740d438039db72a84fa92191f273d0aa16d7.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1793370789467306.png&#39;&gt;&lt;img alt=&#39;b57659465a07a8123c91a04c55aa740d438039db72a84fa92191f273d0aa16d7.png&#39; src=&#39;http://i.4cdn.org/trv/1793370789467306s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-10-30T14:33:09Z</pubDate>
     </item>
     <item>
-      <title>[ 48] Baaaaaa baaaaaa</title>
-      <link>https://boards.4channel.org/trv/thread/2915795/</link>
-      <description>Baaaaaa baaaaaa&lt;p&gt;Original filename: Leidos-1-683x1024.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1791810448859516.jpg&#39;&gt;&lt;img alt=&#39;Leidos-1-683x1024.jpg&#39; src=&#39;http://i.4cdn.org/trv/1791810448859516s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <title>[208] /nuz/ - Nuzlocke and Challenge Run General</title>
+      <link>https://boards.4channel.org/vp/thread/59692960/</link>
+      <description>Spooky Season edition&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;What are you running?&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;How are you running it?&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;How&amp;#039;s your run going?&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Are you doing a weird ruleset? And if so, what is it?&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;/nuz/ resources&lt;/span&gt;&lt;br&gt;Mostly outdated, but if I add something new it will have (Updated) somewhere in it. Let me know if there&amp;#039;s something that needs updated if you have something to replace it with.&lt;br&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Nuzlocke info&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/8b3rHGuX&#39;&gt;https://pastebin.com/8b3rHGuX&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Nuzlocke generator&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://nuzlocke-generator.herokuapp.com/&#39;&gt;https://nuzlocke-generator.herokuapp.com/&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;http://nuzlocke-generator.com/&#39;&gt;http://nuzlocke-generator.com/&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Guide to running the generator locally&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/etNFB00r&#39;&gt;https://pastebin.com/etNFB00r&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Links to official games (thru Sw/Sh) (outdated)&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/hsJ0TaJ7&#39;&gt;https://pastebin.com/hsJ0TaJ7&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Romhack links (outdated)&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/GzWfs9Bz&#39;&gt;https://pastebin.com/GzWfs9Bz&lt;/a&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/GfJ9zhqx&#39;&gt;https://pastebin.com/GfJ9zhqx&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Definitive emulator info (note that OpenEmu is the best option for Macfags period as RBY through B2W2 may all be played on it and all run smoothly)&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/HmVC99sZ&#39;&gt;https://pastebin.com/HmVC99sZ&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Difficulty list&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://pastebin.com/vvwTEgwJ&#39;&gt;https://pastebin.com/vvwTEgwJ&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Pokémon Nuzlocke images&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;http://www.mediafire.com/file/sxu318m9an5ulbm/&#39;&gt;http://www.mediafire.com/file/sxu318m9an5ulbm/&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Pokémon Bank sprites&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;http://www.mediafire.com/file/ueadxvt1f52m0md/&#39;&gt;http://www.mediafire.com/file/ueadxvt1f52m0md/&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Pokémon Home Sprites&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://projectpokemon.org/docs/spriteindex_148/home-sprites-gen-1-r128/&#39;&gt;https://projectpokemon.org/docs/spriteindex_148/home-sprites-gen-1-r128/&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Additional templates&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;http://www.mediafire.com/file/vmfck3jdowgn472&#39;&gt;http://www.mediafire.com/file/vmfck3jdowgn472&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;(UPDATED)Anon&amp;#039;s Level Caps Doc&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://docs.google.com/spreadsheets/d/1ZOwQ2MnzKF-fJuSGEkTUIenGbPoZymS6jYrY6zIbzkk/edit#gid=1752410600&#39;&gt;https://docs.google.com/spreadsheets/d/1ZOwQ2MnzKF-fJuSGEkTUIenGbPoZymS6jYrY6zIbzkk/edit#gid=1752410600&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Level caps/general Nuzlocke info&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://nuzlockeuniversity.ca/2022/01/18/hardcore-nuzlocke-level-caps-by-generation/&#39;&gt;https://nuzlockeuniversity.ca/2022/01/18/hardcore-nuzlocke-level-caps-by-generation/&lt;/a&gt;&lt;br&gt;&lt;span class=&#34;quote&#34;&gt;&amp;gt;Nuzlocke challenge wheel (new!)&lt;/span&gt;&lt;br&gt;&lt;a href=&#39;https://rentry.co/pokemon-challenge-run-autism-wheels&#39;&gt;https://rentry.co/pokemon-challenge-run-autism-wheels&lt;/a&gt;&lt;br&gt;Previous Thread: &lt;span class=&#34;deadlink&#34;&gt;&amp;gt;&amp;gt;59570269&lt;/span&gt;&lt;p&gt;Original filename: Halloween by bluekomadori -.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/vp/1793329005291068.jpg&#39;&gt;&lt;img alt=&#39;Halloween by bluekomadori -.jpg&#39; src=&#39;http://i.4cdn.org/vp/1793329005291068s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
-      <pubDate>2026-10-12T13:07:28Z</pubDate>
+      <pubDate>2026-10-30T02:56:45Z</pubDate>
     </item>
     <item>
-      <title>[ 32] /out/ music?</title>
+      <title>[172] Travel hate thread</title>
+      <link>https://boards.4channel.org/trv/thread/2915671/</link>
+      <description>&lt;span class=&#34;quote&#34;&gt;&amp;gt;Huh oh what&amp;#039;s that? You need to pass me? too bad I have a luggage bag as I am inacapable of actually packing for holiday! Don&amp;#039;t mind me just making loud noise whilst I stroll slowly along and the #1 reason air travel is becoming expensive. Why yes my holiday is only 2 weeks that&amp;#039;s really good for me! Had to suck my bosses dick for it. I need all this luggage and will walk at a slow 5km/h pace whilst you are held up.&lt;/span&gt;&lt;br&gt;&lt;br&gt;What is wrong with these &amp;quot;people&amp;quot;, you only need 4 pair of clothes, macbook, and outlet adapter. What more could you possibly ever need? Some condoms? Maybe a towel if you&amp;#039;re out cheap with the lads to Bali in one of those crummy aussie asshole filled hostels&lt;p&gt;Original filename: istockphoto-1354385636-612x612.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1791770513568899.jpg&#39;&gt;&lt;img alt=&#39;istockphoto-1354385636-612x612.jpg&#39; src=&#39;http://i.4cdn.org/trv/1791770513568899s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-10-12T02:01:53Z</pubDate>
+    </item>
+    <item>
+      <title>[ 33] /out/ music?</title>
       <link>https://boards.4channel.org/out/thread/2882349/</link>
       <description>Post some tunes for hanging/out/ pls. I need some more chill bluegrass type stuff in my library, preferably instrumental but with song lyrics is okay too&lt;br&gt;I tried asking for more tunes similar to this on /mu/, but r/music only knows kpop and gpop(goypop) &amp;quot;music&amp;quot; so that board is a terrible place to ask for anything good&lt;br&gt;&lt;a href=&#39;https://www.youtube.com/watch?v=MO6hw1tk4II&#39;&gt;https://www.youtube.com/watch?v=MO6hw1tk4II&lt;/a&gt;&lt;p&gt;Original filename: 1787304575850361.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/out/1791563854910786.jpg&#39;&gt;&lt;img alt=&#39;1787304575850361.jpg&#39; src=&#39;http://i.4cdn.org/out/1791563854910786s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
@@ -608,14 +615,14 @@
       <pubDate>2026-10-06T18:39:25Z</pubDate>
     </item>
     <item>
-      <title>[157] /hgm/ Homegrownmen 413</title>
+      <title>[158] /hgm/ Homegrownmen 413</title>
       <link>https://boards.4channel.org/out/thread/2881279/</link>
       <description>Apple harvest edition&lt;br&gt;&lt;br&gt;pastebin:&lt;br&gt;&lt;a href=&#39;https://pastebin.com/Mvfh8b87&#39;&gt;https://pastebin.com/Mvfh8b87&lt;/a&gt; (embed)&lt;br&gt;&lt;br&gt;New USDA zone map has been released: &lt;a href=&#39;https://planthardiness.ars.usda.gov/&#39;&gt;https://planthardiness.ars.usda.gov/&lt;/a&gt;&lt;br&gt;&lt;br&gt;Koppen Climate Map: &lt;a href=&#39;https://upload.wikimedia.org/wikipedia/commons/f/fb/K%C3%B6ppen_World_Map_High_Resolution.png&#39;&gt;https://upload.wikimedia.org/wikipedia/commons/f/fb/K%C3%B6ppen_World_Map_High_Resolution.png&lt;/a&gt; (embed)&lt;br&gt;&lt;br&gt;Search terms:&lt;br&gt;Agrarian, Agriculture, Agrology, Agronomy, Aquaculture, Aquaponics, Berkeley Method Hot Composting, Cold Frames, Companion Planting, Composting, Container Gardening, Core Gardening Method, Cultivation, Deep Water Culture (DWC), Dry Farming, Espalier, Farmer&amp;#039;s Market, Forest Gardening, Forestry, Fungiculture, Geoponics, Greenhouses, Homesteading, Horticulture, Hot Boxes, Hügelkultur, Humanure, Hydroponic Dutch Bucket System, Hydroponics, Keyhole Garden, Korean Natural Farming, Kratky Method, Landscaping, Lasagna Gardening, Ley Farming, Market Garden, Mulching, No-till Method, Ollas Irrigation, Orchard, Permaculture, Polyculture, Polytunnels, Propagation, Rain Gutter Garden, Raised Beds, Ranch, Rooftop Gardening, Ruth Stout Garden, Sharecropping, City Slicker Composting, Shifting Cultivation, Soil-bag Gardening, Square Foot Gardening, Stale Seed Bed, Sugar Bush, Truck Farming, Vermiculture, Vertical Gardening, Window Frame Garden, Windrow Composting, Alpaca, Snail, Toad, Trumpeter, Turkey, Worm, biochar, vermicomposting&lt;br&gt;&lt;br&gt;Last thread: &lt;span class=&#34;deadlink&#34;&gt;&amp;gt;&amp;gt;2875147&lt;/span&gt;&lt;p&gt;Original filename: 1766006010636898.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/out/1790539138405833.jpg&#39;&gt;&lt;img alt=&#39;1766006010636898.jpg&#39; src=&#39;http://i.4cdn.org/out/1790539138405833s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
       <pubDate>2026-09-27T19:58:58Z</pubDate>
     </item>
     <item>
-      <title>[ 48] Chronic Wasting Disease</title>
+      <title>[ 49] Chronic Wasting Disease</title>
       <link>https://boards.4channel.org/out/thread/2881083/</link>
       <description>Any hunters have stories/sightings of chronic wasting disease? The concept of prion diseases seems like nature cheating imo&lt;p&gt;Original filename: IMG_4895.jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/out/1790297344058972.jpg&#39;&gt;&lt;img alt=&#39;IMG_4895.jpg&#39; src=&#39;http://i.4cdn.org/out/1790297344058972s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
@@ -629,7 +636,14 @@
       <pubDate>2026-08-28T18:48:48Z</pubDate>
     </item>
     <item>
-      <title>[ 57] I love this brand. I proudly display it on my clothes, water bottle, camping ge</title>
+      <title>[245] Real Traveler&amp;#039;s map™ thread</title>
+      <link>https://boards.4channel.org/trv/thread/2900084/</link>
+      <description>Post your travel maps in this thread. Pic related is the official /trv/ Real Traveler&amp;#039;s map™, edition 4.0.5. I am remaking this general after almost a year of it being dead, so this is not the usual OP.&lt;br&gt;&lt;br&gt;Fill in the countries and subdivisions you have visited, talk about your map and ask others about their maps. You can use the map however you like, the colors are more like suggestions, you don&amp;#039;t have to use them, and you don&amp;#039;t have to use all of them. You can add or remove colors and change the map as much as you want in any way you want. Don&amp;#039;t like this map? Upload a completely different one. Up to you. Despite what some might say, there&amp;#039;s no &amp;quot;wrong&amp;quot; way to use the map, and new posters and less travelled people are welcome and encouraged to stay and post :) This map is a group effort by our board, and we can only improve it if people reach out to share suggestions or corrections.&lt;br&gt;&lt;br&gt;This is the newest edition of the map, edition 4.0.5, updated for September 2025. Thanks to an Anon in previous threads, it is now easier than ever to fill in the map. You can use the website splored.com to easily color in entire countries with a single click. At the time of making this thread, it uses the old 4.0.4 template, so you still need to update it to 4.0.5 with the simplified template, but hopefully it will be updated.&lt;p&gt;Original filename: 405.png&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/trv/1785420966981142.png&#39;&gt;&lt;img alt=&#39;405.png&#39; src=&#39;http://i.4cdn.org/trv/1785420966981142s.jpg&#39;/&gt;&lt;/a&gt;</description>
+      <author>Anonymous</author>
+      <pubDate>2026-07-30T14:16:06Z</pubDate>
+    </item>
+    <item>
+      <title>[ 58] I love this brand. I proudly display it on my clothes, water bottle, camping ge</title>
       <link>https://boards.4channel.org/out/thread/2874151/</link>
       <description>I love this brand. I proudly display it on my clothes, water bottle, camping gear, shoes. Everything I have is Ozark Trail. I think the Walmart family sells it at a loss to get people into camping.&lt;p&gt;Original filename: images (65).jpg&lt;/p&gt;&lt;a href=&#39;http://i.4cdn.org/out/1783604222206248.jpg&#39;&gt;&lt;img alt=&#39;images (65).jpg&#39; src=&#39;http://i.4cdn.org/out/1783604222206248s.jpg&#39;/&gt;&lt;/a&gt;</description>
       <author>Anonymous</author>
